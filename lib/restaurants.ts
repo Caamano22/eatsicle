@@ -1,0 +1,86 @@
+import data from "./restaurants.json";
+
+export interface Dish {
+  name: string;
+  price: number | null;
+}
+
+export interface SignatureDish extends Dish {
+  note: string;
+}
+
+export interface Restaurant {
+  name: string;
+  neighbourhood: string;
+  address?: string;
+  areaNote?: string;
+  cuisine: string;
+  priceBand: string;
+  signatureDish: SignatureDish;
+  alsoOrder: Dish[];
+  budgetPick: Dish | null;
+  dietary: string[];
+  sourceNote: string;
+  checkedDate: string;
+}
+
+export interface DietaryFlags {
+  vegan: boolean;
+  vegetarian: boolean;
+  glutenFree: boolean;
+  halal: boolean;
+}
+
+const restaurants = data.restaurants as Restaurant[];
+
+export function slugify(name: string): string {
+  return name
+    .toLowerCase()
+    .replace(/['’]/g, "")
+    .replace(/&/g, "and")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
+
+export function getAllRestaurants(): Restaurant[] {
+  return restaurants;
+}
+
+export function getRestaurant(slug: string): Restaurant | undefined {
+  return restaurants.find((r) => slugify(r.name) === slug);
+}
+
+/** Price tier 1–4, from the leading run of '$' in the price band. */
+export function priceTier(r: Restaurant): number {
+  const match = r.priceBand.match(/^\$+/);
+  return match ? match[0].length : 1;
+}
+
+/** Just the '$' symbols from the price band, e.g. "$$". */
+export function priceSymbols(r: Restaurant): string {
+  const match = r.priceBand.match(/^\$+/);
+  return match ? match[0] : "$";
+}
+
+export function dietaryFlags(r: Restaurant): DietaryFlags {
+  const joined = r.dietary.join(" ").toLowerCase();
+  return {
+    vegan: joined.includes("vegan"),
+    vegetarian: joined.includes("vegetarian"),
+    glutenFree: joined.includes("gluten-free") || joined.includes("gluten free"),
+    halal: joined.includes("halal"),
+  };
+}
+
+/** 23.95 -> "$23.95", 35.5 -> "$35.50", 23 -> "$23.00" */
+export function formatPrice(price: number): string {
+  return `$${price.toFixed(2)}`;
+}
+
+export function uniqueNeighbourhoods(): string[] {
+  return [...new Set(restaurants.map((r) => r.neighbourhood))].sort();
+}
+
+export function uniqueCuisines(): string[] {
+  return [...new Set(restaurants.map((r) => r.cuisine))].sort();
+}

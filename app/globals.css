@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  /* Eatsicle brand: warm cream, dark chocolate brown, golden orange —
+     from the logo (cream #fdf3d8, brown #472512, bite orange #ef8317). */
+  --color-bg: #fef9ea;
+  --color-cream: #fdf3d8;
+  --color-ink: #472512;
+  --color-muted: #7a5c42;
+  --color-accent: #ef8317;
+  --color-accent-dark: #d96f10;
+  --color-accent-soft: #fdeed3;
+  --color-line: #ecd9ae;
+  --color-card: #fffdf6;
+  --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-display: var(--font-lilita), var(--font-dm-sans), ui-sans-serif,
+    system-ui, sans-serif;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}

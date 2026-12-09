@@ -1,0 +1,747 @@
+{
+  "built": "2026-12-08",
+  "city": "Vancouver, BC",
+  "count": 25,
+  "restaurants": [
+    {
+      "alsoOrder": [
+        {
+          "name": "Phnom Penh Chicken Wings (Large)",
+          "price": 23
+        },
+        {
+          "name": "Phnom Penh Garlic Squid (Small)",
+          "price": 17
+        }
+      ],
+      "budgetPick": {
+        "name": "Phnom Penh Dry Rice Noodles",
+        "price": 15
+      },
+      "checkedDate": "2026-12-08",
+      "cuisine": "Cambodian-Vietnamese",
+      "dietary": [],
+      "name": "Phnom Penh",
+      "neighbourhood": "Chinatown",
+      "priceBand": "$$ — most dishes $15–26, about $20–45 per person",
+      "signatureDish": {
+        "name": "Marinated Butter Beef",
+        "note": "Thin-sliced barely-cooked beef in a tangy pineapple and fish sauce dressing; the dish regulars say you have to order at least once, at a Michelin Bib Gourmand room.",
+        "price": 23.95
+      },
+      "sourceNote": "Michelin Guide Bib Gourmand listing + the restaurant's own delivery menus and menusca.com roundup, prices verified Oct 21, 2026"
+    },
+    {
+      "alsoOrder": [
+        {
+          "name": "Miku Roll",
+          "price": 25
+        },
+        {
+          "name": "Ebi Oshi Sushi",
+          "price": 22
+        }
+      ],
+      "budgetPick": {
+        "name": "Saikyo Miso Sablefish & Aburi Oshi Bento (lunch)",
+        "price": 28
+      },
+      "checkedDate": "2026-12-08",
+      "cuisine": "Japanese (aburi sushi)",
+      "dietary": [],
+      "name": "Miku",
+      "neighbourhood": "Coal Harbour",
+      "priceBand": "$$$$ — dinner about $80–120 per person; lunch bentos $26–32",
+      "signatureDish": {
+        "name": "Salmon Oshi Sushi",
+        "note": "Flame-seared pressed sockeye salmon with jalapeño and Miku sauce; the signature aburi dish that built Miku's reputation and pioneered the style in Canada.",
+        "price": 23
+      },
+      "sourceNote": "Official Miku dinner menu via menusca.com, prices verified Oct 20, 2026; Michelin Recommended"
+    },
+    {
+      "alsoOrder": [
+        {
+          "name": "Rigatoni alla Bolognese",
+          "price": 33
+        },
+        {
+          "name": "Bigoli Nero, Frutti di Mare & Lemon Butter",
+          "price": 37
+        }
+      ],
+      "budgetPick": {
+        "name": "Spaghetti Cacio e Pepe",
+        "price": 25
+      },
+      "checkedDate": "2026-12-08",
+      "cuisine": "Italian (handmade pasta)",
+      "dietary": [
+        "gluten-free options (house-made gluten-free pasta available for pasta dishes, +$5)"
+      ],
+      "name": "Ask for Luigi",
+      "neighbourhood": "Railtown",
+      "priceBand": "$$$ — handmade pastas $25–37, starters $11–36",
+      "signatureDish": {
+        "name": "Luigi's Meatballs",
+        "note": "The dish the Michelin Guide itself singles out at this handmade-pasta room; order them for the table before the pastas arrive.",
+        "price": 28
+      },
+      "sourceNote": "Official menu at askforluigi.com via menusca.com, prices verified Oct 23, 2026; Michelin Guide listing"
+    },
+    {
+      "alsoOrder": [
+        {
+          "name": "Better Better Butter Chicken",
+          "price": 34
+        },
+        {
+          "name": "Lamb Rogan Josh",
+          "price": 35.5
+        }
+      ],
+      "budgetPick": {
+        "name": "Hand Cut Cassava Fries",
+        "price": 17.5
+      },
+      "checkedDate": "2026-12-08",
+      "cuisine": "Indian",
+      "dietary": [
+        "vegetarian options",
+        "vegan options"
+      ],
+      "name": "Vij's",
+      "neighbourhood": "Cambie Village",
+      "priceBand": "$$, roughly $58 per person",
+      "signatureDish": {
+        "name": "Vij's Wine-Marinated Lamb Popsicles",
+        "note": "Wine-marinated lamb chops in garlic fenugreek cream curry over spinach potatoes; the Michelin Guide calls it the restaurant's signature dish.",
+        "price": 39
+      },
+      "sourceNote": "Michelin Guide (Bib Gourmand) + current menu listings, lamb popsicles $39 on the published menu checked Nov 2026; average spend per Bravo Cities listing"
+    },
+    {
+      "alsoOrder": [
+        {
+          "name": "Original California Roll",
+          "price": null
+        },
+        {
+          "name": "BC Roll",
+          "price": null
+        }
+      ],
+      "budgetPick": null,
+      "checkedDate": "2026-12-08",
+      "cuisine": "Japanese (sushi and omakase)",
+      "dietary": [
+        "vegetarian-friendly options"
+      ],
+      "name": "Tojo's",
+      "neighbourhood": "Fairview",
+      "priceBand": "$$$$, omakase menus run about $120-$330 per person",
+      "signatureDish": {
+        "name": "Sushi Bar Omakase",
+        "note": "Chef Hidekazu Tojo's counter omakase is the signature experience; he is credited with inventing the California Roll and popularizing omakase in the city.",
+        "price": 330
+      },
+      "sourceNote": "OpenTable experience listing ($330 Sushi Bar Omakase) and menusca Tojo's price roundup checked Oct 2026; omakase tier range per Vancouver sushi guides"
+    },
+    {
+      "alsoOrder": [
+        {
+          "name": "Kale Salad (pecorino, pangrattato, lemon pepper dressing)",
+          "price": 22
+        },
+        {
+          "name": "Spaghetti Cacio e Pepe",
+          "price": 27
+        }
+      ],
+      "budgetPick": {
+        "name": "Sourdough Focaccia with Rosemary",
+        "price": 11
+      },
+      "checkedDate": "2026-12-08",
+      "cuisine": "Italian (osteria, wood-fired)",
+      "dietary": [
+        "gluten-free options"
+      ],
+      "name": "Savio Volpe",
+      "neighbourhood": "Fraserhood",
+      "priceBand": "$$, roughly $31-$50 per person",
+      "signatureDish": {
+        "name": "Wood-Fired Half Chicken",
+        "note": "Half chicken cooked over the wood fire with salmoriglio and charred lemon; named a standout since opening by Vancouver Magazine and still a menu fixture.",
+        "price": 38
+      },
+      "sourceNote": "Vancouver Magazine review + current menu listings (Bravo Cities and menu roundups crawled Dec 2026); per-person band per OpenTable, which also lists gluten-free options"
+    },
+    {
+      "alsoOrder": [
+        {
+          "name": "Chef's Tasting Menu",
+          "price": 89
+        },
+        {
+          "name": "Squash with Pipián Rojo and Heritage Corn Grits",
+          "price": null
+        }
+      ],
+      "budgetPick": null,
+      "checkedDate": "2026-12-08",
+      "cuisine": "Vegetarian",
+      "dietary": [
+        "vegetarian (entire menu)",
+        "vegan options",
+        "gluten-free options"
+      ],
+      "name": "The Acorn",
+      "neighbourhood": "Mount Pleasant",
+      "priceBand": "$$$, roughly $45-$90 per person",
+      "signatureDish": {
+        "name": "Nettle Parisienne Gnocchi with Morels and Goat Feta",
+        "note": "The dish the Michelin Guide and OpenTable's editors single out from this vegetable-led, zero-waste kitchen; the seasonal menu means no one fixed signature.",
+        "price": null
+      },
+      "sourceNote": "Michelin Guide (Recommended) via restaurant guides + OpenTable listing, which quotes the restaurant catering enthusiastically to vegan and gluten-free diners; tasting menu $89 per OpenTable experiences"
+    },
+    {
+      "alsoOrder": [
+        {
+          "name": "Pressed Salmon Sushi",
+          "price": 16.8
+        },
+        {
+          "name": "Truffle Carbonara Udon",
+          "price": 19.8
+        }
+      ],
+      "budgetPick": {
+        "name": "Kanazawa Curry (lunch)",
+        "price": 13.8
+      },
+      "checkedDate": "2026-12-08",
+      "cuisine": "Japanese (izakaya)",
+      "dietary": [],
+      "name": "Kingyo",
+      "neighbourhood": "West End",
+      "priceBand": "$$, roughly $31-$50 per person",
+      "signatureDish": {
+        "name": "Stone Grilled Wagyu Beef",
+        "note": "Wagyu seared at the table on a hot stone (ishiyaki); the dish izakaya guides and diner reviews name again and again.",
+        "price": 35
+      },
+      "sourceNote": "menusca Kingyo menu-price roundup transcribed from the official menu, checked Oct 2026; per-person band per OpenTable"
+    },
+    {
+      "alsoOrder": [
+        {
+          "name": "Sichuan Fried Chicken",
+          "price": 16
+        },
+        {
+          "name": "Kick Ass House Fried Rice",
+          "price": 24
+        }
+      ],
+      "budgetPick": {
+        "name": "Daily Pickles",
+        "price": 9
+      },
+      "checkedDate": "2026-12-08",
+      "cuisine": "Chinese (modern brasserie, shared plates)",
+      "dietary": [
+        "vegan options",
+        "gluten-free (celiac-friendly) options"
+      ],
+      "name": "Bao Bei",
+      "neighbourhood": "Chinatown",
+      "priceBand": "$$$, roughly $45-$90 per person",
+      "signatureDish": {
+        "name": "Mantou Buns with Braised Pork Belly",
+        "note": "Steamed mantou filled with braised pork, hoisin, pickled ginger and miso-serrano aioli; the order the Michelin Guide points to first.",
+        "price": 18
+      },
+      "sourceNote": "Michelin Guide (Recommended) via restaurant guides + current DoorDash menu set by the restaurant, which marks vegan and celiac-friendly items; per-person range per OpenTravelGuide 2026"
+    },
+    {
+      "alsoOrder": [
+        {
+          "name": "Moules Coquotte",
+          "price": 40
+        },
+        {
+          "name": "Chèvre Chaud",
+          "price": 29
+        }
+      ],
+      "budgetPick": {
+        "name": "Salade Hivernale",
+        "price": 21
+      },
+      "checkedDate": "2026-12-08",
+      "cuisine": "Belgian",
+      "dietary": [],
+      "name": "Chambar",
+      "neighbourhood": "Crosstown",
+      "priceBand": "$$$, mains run $30-$49 (four-course set menu $90)",
+      "signatureDish": {
+        "name": "Moules Frites Congolaise",
+        "note": "Mussels in tomato coconut cream with smoked chili, lime and cilantro, frites included; the Congolaise is the most famous of Chambar's three moules frites.",
+        "price": 39
+      },
+      "sourceNote": "Official Chambar dinner menu (chambar.com) cross-checked with menusca price roundup verified Oct 23, 2026"
+    },
+    {
+      "address": "370 Cambie St",
+      "alsoOrder": [
+        {
+          "name": "Meatball Sandwich",
+          "price": 16.5
+        },
+        {
+          "name": "Buffalo Chicken Sandwich",
+          "price": 16.5
+        }
+      ],
+      "budgetPick": {
+        "name": "Grilled Cheese Sandwich",
+        "price": 14.0
+      },
+      "checkedDate": "2026-12-08",
+      "cuisine": "Sandwiches (Italian-style, porchetta-focused)",
+      "dietary": [
+        "vegetarian options (dedicated vegetarian sandwich section: eggplant parmesan, grilled cheese)"
+      ],
+      "name": "Meat & Bread",
+      "neighbourhood": "Gastown",
+      "priceBand": "$ — about $14–20 per person (sandwiches $14–$17.50, soups and salads $7)",
+      "signatureDish": {
+        "name": "Porchetta Sandwich",
+        "note": "Slow-roasted pork carved fresh to order with crackling and salsa verde — the sandwich the shop was built on and the one every guide names.",
+        "price": 16.0
+      },
+      "sourceNote": "Merchant-set delivery menus (DoorDash/Uber Eats, Cambie St) plus menusca.com price roundup checked Oct 2026; local Gastown food guides name the porchetta as the signature"
+    },
+    {
+      "address": "530 Robson St",
+      "alsoOrder": [
+        {
+          "name": "Wagyu Beef Terimayo Hot Dog",
+          "price": 15.61
+        },
+        {
+          "name": "Okonomi Hot Dog",
+          "price": 10.61
+        }
+      ],
+      "areaNote": "Also on Burrard St",
+      "budgetPick": {
+        "name": "All Beef Hot Dog",
+        "price": 9.36
+      },
+      "checkedDate": "2026-12-08",
+      "cuisine": "Japanese-style hot dogs (street food)",
+      "dietary": [
+        "vegetarian options (full veggie hot dog lineup, including Veggie Terimayo and Veggie Okonomi)"
+      ],
+      "name": "Japadog",
+      "neighbourhood": "Downtown",
+      "priceBand": "$ — about $9–16 per person (most specialty dogs $9–13)",
+      "signatureDish": {
+        "name": "Kurobuta Terimayo Hot Dog",
+        "note": "Kurobuta pork sausage with teriyaki sauce, Japanese mayo, fried onions and seaweed — the Terimayo is the dog that made Japadog famous, and the Kurobuta version tops the most-ordered lists.",
+        "price": 11.86
+      },
+      "sourceNote": "Robson St delivery menus (Uber Eats/DoorDash, crawled Dec 2026) — delivery prices; the Burrard St SkipTheDishes listing shows the same dog at $9.76 in-store"
+    },
+    {
+      "address": "2450 Yukon St (flagship)",
+      "alsoOrder": [
+        {
+          "name": "Quesabirrias (order of 2)",
+          "price": 19.5
+        },
+        {
+          "name": "Taco Carnitas",
+          "price": 9.0
+        }
+      ],
+      "areaNote": "Several Vancouver locations",
+      "budgetPick": {
+        "name": "Taco Enfrijolada",
+        "price": 7.5
+      },
+      "checkedDate": "2026-12-08",
+      "cuisine": "Mexican (Mexico City-style street tacos)",
+      "dietary": [
+        "vegetarian options (enfrijolada bean, rajas poblano and hongos huitlacoche mushroom tacos at $7.50)"
+      ],
+      "name": "La Taqueria",
+      "neighbourhood": "Mount Pleasant",
+      "priceBand": "$ — about $16–24 per person (single tacos $7.50–$9.75 on house-made tortillas)",
+      "signatureDish": {
+        "name": "Taco al Pastor (corn tortilla)",
+        "note": "Pork shaved off the traditional trompo spit with pineapple, onion, cilantro and green salsa — the Mexico City pastor is the shop's namesake order, with a whole menu section built around the trompo.",
+        "price": 8.0
+      },
+      "sourceNote": "Merchant-set delivery menus (Uber Eats/DoorDash/SkipTheDishes, Yukon St) cross-checked against menusca.com roundup, prices verified Oct 18, 2026; the official site posts no prices"
+    },
+    {
+      "address": "780 Richards St",
+      "alsoOrder": [
+        {
+          "name": "Fricassée (braised short ribs, fried eggs, focaccia)",
+          "price": 25.0
+        },
+        {
+          "name": "Cassoulet",
+          "price": 23.0
+        }
+      ],
+      "budgetPick": {
+        "name": "Avocado Toast",
+        "price": 10.35
+      },
+      "checkedDate": "2026-12-08",
+      "cuisine": "Mediterranean-inspired brunch and Belgian waffles",
+      "dietary": [
+        "vegetarian options (dedicated vegetarian versions of mains, including Veg Paella, Veg Tagine and a veggie burger)"
+      ],
+      "name": "Medina",
+      "neighbourhood": "Downtown",
+      "priceBand": "$$ — about $25–40 per person (mains roughly $18–$27; the waffle itself is $4.20)",
+      "signatureDish": {
+        "name": "Liège Style Waffle",
+        "note": "Dense, caramelised Belgian waffle with toppings like milk chocolate lavender and raspberry caramel — the dish every brunch guide says not to leave without ordering.",
+        "price": 4.2
+      },
+      "sourceNote": "SkipTheDishes menu (crawled Dec 2026) and DoorDash merchant menu for prices; local brunch guides and a Michelin Guide mention (via press) for the waffle and fricassée consensus"
+    },
+    {
+      "address": "532 W Broadway (flagship)",
+      "alsoOrder": [
+        {
+          "name": "Dan-Dan Noodles",
+          "price": 15.95
+        },
+        {
+          "name": "Pan-Fried Pork Dumplings",
+          "price": 13.95
+        }
+      ],
+      "areaNote": "Also in Mount Pleasant and Kitsilano",
+      "budgetPick": {
+        "name": "Xiao-Long Bao Steamed Buns (6 pc)",
+        "price": 12.95
+      },
+      "checkedDate": "2026-12-08",
+      "cuisine": "Northern Chinese (hand-pulled noodles and dim sum)",
+      "dietary": [
+        "vegetarian options (dan-dan noodles listed as available vegetarian; vegetable and tofu soup noodles on the menu)"
+      ],
+      "name": "Peaceful Restaurant",
+      "neighbourhood": "Fairview",
+      "priceBand": "$ — about $13–25 per person (noodle bowls $15.95, dim sum $12.95–$14.95, mains up to $24.95)",
+      "signatureDish": {
+        "name": "Peaceful Beef Rolls",
+        "note": "Sliced beef and green onion wrapped in a flaky green-onion pancake — the award-winning roll the menu roundups explicitly call the signature, from a Diners, Drive-Ins and Dives-featured kitchen.",
+        "price": 14.95
+      },
+      "sourceNote": "Restaurant's merchant-set menus (DoorDash/SkipTheDishes across its Vancouver locations, crawled Dec 2026) plus menusca.com roundup checked Oct 2026; prices consistent across locations"
+    },
+    {
+      "address": "1505 W 1st Ave (Fisherman's Wharf)",
+      "alsoOrder": [
+        {
+          "name": "Halibut Fish & Chips",
+          "price": null
+        },
+        {
+          "name": "Salmon Tacones",
+          "price": null
+        }
+      ],
+      "budgetPick": {
+        "name": "Seared Albacore Tuna Tacone (daily special)",
+        "price": 7.5
+      },
+      "checkedDate": "2026-12-08",
+      "cuisine": "Seafood shack (BC fish & chips and tacones)",
+      "dietary": [],
+      "name": "Go Fish",
+      "neighbourhood": "Granville Island",
+      "priceBand": "$ — about $15–25 per person (fish & chips $16–$32 depending on fish and pieces)",
+      "signatureDish": {
+        "name": "Cod Fish & Chips",
+        "note": "Beer-battered local fish with pommes frites and Pacific Rim coleslaw, eaten at seawall picnic tables by the fishing boats — the order every guide and review names first.",
+        "price": 16.0
+      },
+      "sourceNote": "On-site menu photographed Sept 2026 (fish & chips $16–$32, sandwiches $17.50–$18.50) and a Nov 2026 visit report (cod fish & chips, tuna tacones $7.50 daily special); local guides put a meal at $15–25 a head. No dietary options documented in sources"
+    },
+    {
+      "alsoOrder": [
+        {
+          "name": "Lemongrass Chicken Taco",
+          "price": 8.5
+        },
+        {
+          "name": "Tacofino Tots",
+          "price": 7.0
+        }
+      ],
+      "areaNote": "Yaletown, East Hastings, Mount Pleasant and more; born as a Tofino food truck",
+      "budgetPick": {
+        "name": "Tempura Squash Taco",
+        "price": 8.0
+      },
+      "checkedDate": "2026-12-08",
+      "cuisine": "Mexican (West Coast / Baja-style tacos and burritos)",
+      "dietary": [
+        "vegan options (cauliflower taco marked vegan, vegan gochujang chikun taco, vegan burritos)",
+        "vegetarian options (halloumi and squash tacos, Super Veg burrito)",
+        "gluten-free options (Ocho location menu lists gluten-free items)"
+      ],
+      "name": "Tacofino",
+      "neighbourhood": "Multiple locations",
+      "priceBand": "$ — about $10–21 per person (tacos $8–$10, burritos $16.50–$20.35)",
+      "signatureDish": {
+        "name": "Fish Taco",
+        "note": "Crispy tempura Pacific cod with cabbage, salsa fresca and chipotle mayo — the original Tofino food-truck taco, called the signature in the official-menu price roundup.",
+        "price": 9.0
+      },
+      "sourceNote": "Official tacofino.com menu via menusca.com roundup verified Oct 18, 2026 (in-store prices; online ordering runs slightly higher, e.g. fish taco $9.90 on delivery apps)"
+    },
+    {
+      "alsoOrder": [
+        {
+          "name": "Blue Water Tower (three-tier seafood tower)",
+          "price": 205
+        },
+        {
+          "name": "Lobster Roll",
+          "price": 33
+        }
+      ],
+      "budgetPick": {
+        "name": "Garden Roll (sushi bar)",
+        "price": 15
+      },
+      "checkedDate": "2026-12-08",
+      "cuisine": "West Coast seafood",
+      "dietary": [
+        "vegetarian options"
+      ],
+      "name": "Blue Water Cafe",
+      "neighbourhood": "Yaletown",
+      "priceBand": "$$$$ — roughly $100–150 per person at dinner",
+      "signatureDish": {
+        "name": "Haida Gwaii Sablefish",
+        "note": "Miso sake-glazed sablefish that reviewers and servers alike single out as the signature plate",
+        "price": 52
+      },
+      "sourceNote": "Official menu (bluewatercafe.ca) plus menusca.com price roundup verified Oct 23, 2026 and TripAdvisor reviews; official Oct 2025 menu listed the sablefish at $54"
+    },
+    {
+      "alsoOrder": [
+        {
+          "name": "The Hawksworth Tower (two-tier seafood tower)",
+          "price": 148
+        },
+        {
+          "name": "Bradner Farm Organic Beef Tenderloin",
+          "price": 66
+        }
+      ],
+      "budgetPick": {
+        "name": "Three-course Business Lunch",
+        "price": 36
+      },
+      "checkedDate": "2026-12-08",
+      "cuisine": "Contemporary Canadian",
+      "dietary": [],
+      "name": "Hawksworth",
+      "neighbourhood": "Downtown",
+      "priceBand": "$$$$ — à la carte mains $29–$66; expect $100+ per person",
+      "signatureDish": {
+        "name": "Miso Marinated Haida Gwaii Sablefish",
+        "note": "The long-running dish that anchors Hawksworth's set menus and the one reviewers say they would order without thinking twice",
+        "price": 54
+      },
+      "sourceNote": "Official menu PDF (hawksworthrestaurant.com) via menusca.com, prices verified Oct 23, 2026; fixed-price experiences via OpenTable"
+    },
+    {
+      "alsoOrder": [
+        {
+          "name": "Aebleskiver",
+          "price": 18
+        },
+        {
+          "name": "Foie Gras NRG Bar",
+          "price": 13
+        }
+      ],
+      "budgetPick": {
+        "name": "Everything All the Time Milk Bun",
+        "price": 14
+      },
+      "checkedDate": "2026-12-08",
+      "cuisine": "Contemporary Canadian (seasonal, produce-led)",
+      "dietary": [],
+      "name": "Published on Main",
+      "neighbourhood": "Mount Pleasant",
+      "priceBand": "$$$$ — Harvest tasting menu $170 per person; roughly $120–$180 per person",
+      "signatureDish": {
+        "name": "Snack Attack",
+        "note": "The opening snack selection Good Life Vancouver explicitly calls the restaurant's signature, served on the tasting menu",
+        "price": null
+      },
+      "sourceNote": "Michelin Guide (one star) and Good Life Vancouver's Harvest menu review, Nov 2026; tasting price via the restaurant's OpenTable experiences listing, Oct 2026; à la carte prices from a Nov 2026 diner review"
+    },
+    {
+      "alsoOrder": [
+        {
+          "name": "Tajarin (butter, roasted mushrooms, miso-cured yolk)",
+          "price": 37
+        },
+        {
+          "name": "Yuzu Tagliatelle",
+          "price": 45
+        }
+      ],
+      "budgetPick": {
+        "name": "Pickle Plate",
+        "price": 12
+      },
+      "checkedDate": "2026-12-08",
+      "cuisine": "Japanese-Italian",
+      "dietary": [],
+      "name": "Kissa Tanto",
+      "neighbourhood": "Chinatown",
+      "priceBand": "$$$$ — pastas $37–$52, mains up to $65; roughly $90–$180 per person",
+      "signatureDish": {
+        "name": "Charcoal Udon",
+        "note": "Dungeness crab, prawns and squid in Calabrian chili butter; called the signature dish and a classic that has survived every menu since opening",
+        "price": 52
+      },
+      "sourceNote": "Official menu (kissatanto.com) via menusca.com, prices verified Oct 23, 2026; Michelin Guide (one star) and YumYak profile checked Nov 24, 2026"
+    },
+    {
+      "alsoOrder": [
+        {
+          "name": "Oyster with apple-jalapeño mignonette and shaved foie gras",
+          "price": null
+        }
+      ],
+      "budgetPick": null,
+      "checkedDate": "2026-12-08",
+      "cuisine": "Contemporary Canadian (tasting menu only)",
+      "dietary": [],
+      "name": "AnnaLena",
+      "neighbourhood": "Kitsilano",
+      "priceBand": "$$$$ — tasting menu $198 per person",
+      "signatureDish": {
+        "name": "Torn Bread with Mussels and Broth",
+        "note": "Torched, torn loaf brushed with confit garlic oil; Canada's 100 Best calls it a customer favourite from day one and a longer-running signature",
+        "price": null
+      },
+      "sourceNote": "Michelin Guide (two stars, 2026) and Canada's 100 Best via YumYak profile checked Nov 24, 2026; tasting menu price from the official site, Nov 11, 2026"
+    },
+    {
+      "alsoOrder": [
+        {
+          "name": "\"Fiss n' Rice\" (wild sockeye on Ojibway wild rice)",
+          "price": 36
+        },
+        {
+          "name": "Salmon Sampler (salmon served 3 ways)",
+          "price": 22
+        }
+      ],
+      "budgetPick": {
+        "name": "Signature Bannock with butter and rotating berry jam",
+        "price": 5.5
+      },
+      "checkedDate": "2026-12-08",
+      "cuisine": "Indigenous",
+      "dietary": [
+        "gluten-free options",
+        "vegetarian options"
+      ],
+      "name": "Salmon n' Bannock",
+      "neighbourhood": "Fairview",
+      "priceBand": "$$ — dinner mains $28–$45; roughly $25–$45 per person",
+      "signatureDish": {
+        "name": "Bison Pot Roast",
+        "note": "Slow-cooked for 24 hours; Vancouver Tourism calls it the signature and the dish most regulars order",
+        "price": 42
+      },
+      "sourceNote": "Official menu (salmonandbannock.net) via MenuBank and Dish Directory, checked Nov–Dec 2026; signature-dish consensus from Destination Vancouver (vancouvertourism.org)"
+    },
+    {
+      "alsoOrder": [
+        {
+          "name": "Pho Hoang",
+          "price": 14
+        },
+        {
+          "name": "Chicken Wings (Canh Ga)",
+          "price": 14
+        }
+      ],
+      "budgetPick": {
+        "name": "Fresh rolls (Cay Me, Sai Gon or Bo Bia)",
+        "price": 6
+      },
+      "checkedDate": "2026-12-08",
+      "cuisine": "Vietnamese",
+      "dietary": [
+        "vegan options",
+        "gluten-free options"
+      ],
+      "name": "Anh and Chi",
+      "neighbourhood": "Mount Pleasant",
+      "priceBand": "$$ — roughly $20–$40 per person",
+      "signatureDish": {
+        "name": "Signature Vermicelli Bowl",
+        "note": "The dish the restaurant is best known for by name; price from the Uber Eats delivery listing",
+        "price": 28
+      },
+      "sourceNote": "Brand-managed SkipTheDishes menu via menusca.com, prices verified Oct 22, 2026 (menu labels dishes vegan and gluten-friendly); signature consensus from Skip Menu reviewer roundup"
+    },
+    {
+      "alsoOrder": [
+        {
+          "name": "Kibbeh",
+          "price": 16
+        },
+        {
+          "name": "Crispy Cauliflower",
+          "price": 15
+        }
+      ],
+      "budgetPick": {
+        "name": "Maneesh Za'atar",
+        "price": 4
+      },
+      "checkedDate": "2026-12-08",
+      "cuisine": "Syrian",
+      "dietary": [
+        "halal",
+        "vegan options",
+        "vegetarian options",
+        "gluten-free options"
+      ],
+      "name": "Tayybeh",
+      "neighbourhood": "Mount Pleasant",
+      "priceBand": "$$ — most dishes under $30; roughly $20–$30 per person",
+      "signatureDish": {
+        "name": "Knafeh",
+        "note": "The most-ordered item on the delivery menu, with reviewers calling it the best in town",
+        "price": 10
+      },
+      "sourceNote": "DoorDash menu for the 151 W Broadway restaurant (cuisine tags list halal, vegetarian, vegan); vegan and gluten-free items documented as clearly labelled by spinach.guide; dishes to order per vancouver.page"
+    }
+  ]
+}

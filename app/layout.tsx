@@ -16,14 +16,14 @@ const lilita = Lilita_One({
 });
 
 export const metadata: Metadata = {
-  title: "Eatsicle — The one dish to order, at every Vancouver restaurant",
+  title: "Eatsicle — The dish everyone's actually there for",
   description:
     "A curated Vancouver guide to the one dish to order at every restaurant: the signature dish locals and reviewers name again and again, with prices, budget picks and dietary notes — each entry checked against published menus.",
   metadataBase: new URL("https://www.eatsicle.com"),
   openGraph: {
-    title: "Eatsicle — The one dish to order, at every Vancouver restaurant",
+    title: "Eatsicle — The dish everyone's actually there for",
     description:
-      "One dish. Every restaurant. The one to order. A curated guide to Vancouver's signature dishes.",
+      "The dish everyone's actually there for — a curated guide to Vancouver's signature dishes.",
     type: "website",
   },
 };
@@ -55,7 +55,44 @@ export default function RootLayout({
         <main>{children}</main>
         <footer className="mt-16 border-t border-line bg-cream/60">
           <div className="mx-auto max-w-6xl px-4 py-8 text-sm text-muted sm:px-6">
-            <p>
+            <div className="border-b border-line pb-6">
+              <p className="text-xs font-semibold uppercase tracking-wider text-muted">
+                More from Caamo Labs
+              </p>
+              <ul className="mt-3 grid gap-3 sm:grid-cols-2">
+                <li>
+                  <a className="font-semibold text-ink underline decoration-accent decoration-2 underline-offset-2 hover:text-accent-dark" href="https://geddit.ca" target="_blank" rel="noreferrer">
+                    Geddit
+                  </a>
+                  <span className="block text-sm text-muted">Got a problem? Get a plan — everyday problems in BC, sorted step by step.</span>
+                </li>
+                <li>
+                  <a className="font-semibold text-ink underline decoration-accent decoration-2 underline-offset-2 hover:text-accent-dark" href="https://askemall.com" target="_blank" rel="noreferrer">
+                    AskEmAll
+                  </a>
+                  <span className="block text-sm text-muted">One question, several AI answers side by side.</span>
+                </li>
+                <li>
+                  <a className="font-semibold text-ink underline decoration-accent decoration-2 underline-offset-2 hover:text-accent-dark" href="https://rentalrights.ca" target="_blank" rel="noreferrer">
+                    RentalRights
+                  </a>
+                  <span className="block text-sm text-muted">Tenancy rights and tools for BC and Ontario renters and landlords.</span>
+                </li>
+                <li>
+                  <a className="font-semibold text-ink underline decoration-accent decoration-2 underline-offset-2 hover:text-accent-dark" href="https://stratarights.ca" target="_blank" rel="noreferrer">
+                    StrataRights
+                  </a>
+                  <span className="block text-sm text-muted">Strata and condo tools for BC and Ontario owners and councils.</span>
+                </li>
+                <li>
+                  <a className="font-semibold text-ink underline decoration-accent decoration-2 underline-offset-2 hover:text-accent-dark" href="https://www.travelrights.ca" target="_blank" rel="noreferrer">
+                    TravelRights
+                  </a>
+                  <span className="block text-sm text-muted">Travel problems solved, from flight compensation to lost passports.</span>
+                </li>
+              </ul>
+            </div>
+            <p className="mt-6">
               Eatsicle is a{" "}
               <a
                 href="https://www.caamolabs.com"

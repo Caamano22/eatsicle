@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About — How Eatsicle picks the one dish | Eatsicle",
+  title: "How Eatsicle Picks Vancouver's Signature Dishes | Eatsicle",
+  alternates: { canonical: "/about" },
   description:
     "How Eatsicle chooses each Vancouver restaurant's signature dish, where the prices come from, and what to know about dietary notes and allergies.",
 };

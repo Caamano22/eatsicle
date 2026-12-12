@@ -16,7 +16,7 @@ const lilita = Lilita_One({
 });
 
 export const metadata: Metadata = {
-  title: "Eatsicle — The dish everyone's actually there for",
+  title: "What to Order at Vancouver Restaurants | Eatsicle",
   description:
     "A curated Vancouver guide to the one dish to order at every restaurant: the signature dish locals and reviewers name again and again, with prices, budget picks and dietary notes — each entry checked against published menus.",
   metadataBase: new URL("https://www.eatsicle.com"),

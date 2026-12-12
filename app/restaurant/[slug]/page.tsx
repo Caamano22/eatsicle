@@ -20,9 +20,13 @@ export async function generateMetadata({
   const { slug } = await params;
   const r = getRestaurant(slug);
   if (!r) return { title: "Restaurant not found — Eatsicle" };
+  const title = `${r.name} Vancouver — the dish to order: ${r.signatureDish.name}`;
+  const description = `${r.name} in ${r.neighbourhood}, Vancouver (${r.cuisine}): the dish to order is ${r.signatureDish.name}${r.signatureDish.price !== null ? ` (${formatPrice(r.signatureDish.price)})` : ""}. ${r.signatureDish.note}`;
   return {
-    title: `${r.name} — Order the ${r.signatureDish.name} | Eatsicle`,
-    description: `At ${r.name} (${r.neighbourhood}, ${r.cuisine}), the one dish to order is the ${r.signatureDish.name}. ${r.signatureDish.note}`,
+    title,
+    description,
+    alternates: { canonical: `/restaurant/${slug}` },
+    openGraph: { title, description, type: "website", url: `/restaurant/${slug}` },
   };
 }
 

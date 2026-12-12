@@ -6,7 +6,7 @@ const SITE_URL = "https://www.eatsicle.com";
 // Fixed last-modified date (launch date) so the sitemap prerenders
 // statically. With Cache Components enabled, new Date() would make it
 // dynamic instead.
-const LAST_MODIFIED = "2026-12-09";
+const LAST_MODIFIED = "2026-12-11";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes: Array<{

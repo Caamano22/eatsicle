@@ -33,6 +33,40 @@ export default function HomePage() {
         </p>
       </section>
 
+      <section
+        aria-labelledby="how-eatsicle-works"
+        className="mx-auto my-6 flex max-w-3xl flex-col items-center gap-6 rounded-3xl border border-line bg-card p-6 sm:flex-row sm:p-8"
+      >
+        <div className="flex-1 text-center sm:text-left">
+          <h2
+            id="how-eatsicle-works"
+            className="font-display text-2xl leading-tight sm:text-3xl"
+          >
+            See how Eatsicle works
+          </h2>
+          <p id="eatsicle-video-description" className="mt-3 text-muted">
+            Big menu, no idea what the restaurant is actually known for? In
+            29 seconds, see how Eatsicle finds the signature dish, the
+            price, what else to order, and a budget pick.
+          </p>
+        </div>
+        <video
+          aria-label="See how Eatsicle works"
+          aria-describedby="eatsicle-video-description"
+          className="aspect-[9/16] w-56 shrink-0 rounded-2xl bg-ink shadow-md"
+          controls
+          playsInline
+          preload="none"
+          poster="/videos/eatsicle-explainer-poster.jpg"
+          width={720}
+          height={1280}
+        >
+          <source src="/videos/eatsicle-explainer.mp4" type="video/mp4" />
+          Your browser cannot play this video.{" "}
+          <a href="/videos/eatsicle-explainer.mp4">Download it instead.</a>
+        </video>
+      </section>
+
       <Explorer
         restaurants={restaurants}
         neighbourhoods={uniqueNeighbourhoods()}

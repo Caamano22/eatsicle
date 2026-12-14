@@ -61,25 +61,25 @@ export default function RootLayout({
               </p>
               <ul className="mt-3 grid gap-3 sm:grid-cols-2">
                 <li>
-                  <a className="font-semibold text-ink underline decoration-accent decoration-2 underline-offset-2 hover:text-accent-dark" href="https://geddit.ca" target="_blank" rel="noreferrer">
+                  <a className="font-semibold text-ink underline decoration-accent decoration-2 underline-offset-2 hover:text-accent-dark" href="https://www.geddit.ca" target="_blank" rel="noreferrer">
                     Geddit
                   </a>
                   <span className="block text-sm text-muted">Got a problem? Get a plan — everyday problems in BC, sorted step by step.</span>
                 </li>
                 <li>
-                  <a className="font-semibold text-ink underline decoration-accent decoration-2 underline-offset-2 hover:text-accent-dark" href="https://askemall.com" target="_blank" rel="noreferrer">
+                  <a className="font-semibold text-ink underline decoration-accent decoration-2 underline-offset-2 hover:text-accent-dark" href="https://www.askemall.com" target="_blank" rel="noreferrer">
                     AskEmAll
                   </a>
                   <span className="block text-sm text-muted">One question, several AI answers side by side.</span>
                 </li>
                 <li>
-                  <a className="font-semibold text-ink underline decoration-accent decoration-2 underline-offset-2 hover:text-accent-dark" href="https://rentalrights.ca" target="_blank" rel="noreferrer">
+                  <a className="font-semibold text-ink underline decoration-accent decoration-2 underline-offset-2 hover:text-accent-dark" href="https://www.rentalrights.ca" target="_blank" rel="noreferrer">
                     RentalRights
                   </a>
                   <span className="block text-sm text-muted">Tenancy rights and tools for BC and Ontario renters and landlords.</span>
                 </li>
                 <li>
-                  <a className="font-semibold text-ink underline decoration-accent decoration-2 underline-offset-2 hover:text-accent-dark" href="https://stratarights.ca" target="_blank" rel="noreferrer">
+                  <a className="font-semibold text-ink underline decoration-accent decoration-2 underline-offset-2 hover:text-accent-dark" href="https://www.stratarights.ca" target="_blank" rel="noreferrer">
                     StrataRights
                   </a>
                   <span className="block text-sm text-muted">Strata and condo tools for BC and Ontario owners and councils.</span>

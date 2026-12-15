@@ -1,7 +1,7 @@
 {
-  "built": "2026-12-08",
+  "built": "2026-12-15",
   "city": "Vancouver, BC",
-  "count": 25,
+  "count": 30,
   "restaurants": [
     {
       "alsoOrder": [
@@ -74,7 +74,7 @@
         "name": "Spaghetti Cacio e Pepe",
         "price": 25
       },
-      "checkedDate": "2026-12-08",
+      "checkedDate": "2026-12-15",
       "cuisine": "Italian (handmade pasta)",
       "dietary": [
         "gluten-free options (house-made gluten-free pasta available for pasta dishes, +$5)"
@@ -742,6 +742,163 @@
         "price": 10
       },
       "sourceNote": "DoorDash menu for the 151 W Broadway restaurant (cuisine tags list halal, vegetarian, vegan); vegan and gluten-free items documented as clearly labelled by spinach.guide; dishes to order per vancouver.page"
+    },
+    {
+      "address": "182 Keefer St, Vancouver V6A 1X4",
+      "alsoOrder": [
+        {
+          "name": "Chicken and waffles",
+          "price": 18.15
+        },
+        {
+          "name": "Classic fried chicken sandwich",
+          "price": 16.65
+        }
+      ],
+      "budgetPick": {
+        "name": "Jr. Juke Sandwich",
+        "price": 7.4
+      },
+      "checkedDate": "2026-12-15",
+      "cuisine": "Southern-style fried chicken",
+      "dietary": [
+        "gluten-free options (fried chicken and many sides marked gluten-free; gluten-free sandwich buns available)"
+      ],
+      "name": "Juke Fried Chicken",
+      "neighbourhood": "Chinatown",
+      "priceBand": "$ — most single orders $7.40–$18.15; sharing meals higher",
+      "signatureDish": {
+        "name": "Classic fried chicken, three pieces",
+        "note": "Buttermilk-brined local chicken in a crisp gluten-free coating. It is the straightforward order that made this Chinatown spot a fried-chicken destination, before getting into sandwiches or waffles.",
+        "price": 12.15
+      },
+      "sourceNote": "Prices from Juke's merchant Toast ordering menu, checked Dec 15, 2026; Destination Vancouver Chinatown and comfort-food guides for signature-dish consensus"
+    },
+    {
+      "address": "1938 West 4th Avenue, Vancouver, BC, V6J 1M5",
+      "alsoOrder": [
+        {
+          "name": "Pacific Halibut Green Curry",
+          "price": 46
+        },
+        {
+          "name": "Hot and Sour Soup of BC Halibut",
+          "price": 38
+        }
+      ],
+      "budgetPick": {
+        "name": "Vegetarian Pad Thai",
+        "price": 26
+      },
+      "checkedDate": "2026-12-15",
+      "cuisine": "Modern Thai",
+      "dietary": [
+        "vegetarian options",
+        "vegan options",
+        "gluten-free options (tom kha coconut mushroom soup lists a gluten-free option)"
+      ],
+      "name": "Maenam",
+      "neighbourhood": "Kitsilano",
+      "priceBand": "$$$ — dinner starters $24–38, mains $38–54",
+      "signatureDish": {
+        "name": "Massaman Lamb Shank Curry",
+        "note": "A braised lamb shank with roasted onion, crisp potatoes, cashew and fried shallots. Rich, warming and built for sharing with rice, it is the long-running curry order at this Michelin-recommended Thai room.",
+        "price": 54
+      },
+      "sourceNote": "Official Maenam dinner menu, checked Dec 15, 2026; Michelin-recommended, with local guides pointing to the massaman lamb shank and halibut green curry"
+    },
+    {
+      "address": "3096 Main St, Vancouver, BC",
+      "alsoOrder": [
+        {
+          "name": "After School Special",
+          "price": 24.75
+        },
+        {
+          "name": "Mac & Cheese",
+          "price": 19
+        }
+      ],
+      "budgetPick": {
+        "name": "Straight Up Tomato (soup + salad)",
+        "price": 17
+      },
+      "checkedDate": "2026-12-15",
+      "cuisine": "Comfort food / bistro",
+      "dietary": [
+        "vegetarian options"
+      ],
+      "name": "Burgoo",
+      "neighbourhood": "Mount Pleasant",
+      "priceBand": "$$ — most mains in the high teens to $30",
+      "signatureDish": {
+        "name": "Beef Bourguignon",
+        "note": "The long-running centrepiece of a menu built for rainy days: beef braised in red wine with pearl onions, carrots, mushrooms and bacon over mashed potatoes. It is the dish local comfort-food guides keep pointing people to here.",
+        "price": 30
+      },
+      "sourceNote": "Prices from Burgoo's own Fall 2026 menu PDF (dine-in; delivery listings are higher and were not used). Destination Vancouver for comfort-food consensus. Check allergens with the restaurant."
+    },
+    {
+      "address": "315 Carrall Street, Vancouver, BC",
+      "alsoOrder": [
+        {
+          "name": "Full Nelson Sandwich",
+          "price": 17
+        },
+        {
+          "name": "Wild Smoked Salmon on Seed",
+          "price": 18
+        }
+      ],
+      "budgetPick": {
+        "name": "Soup & Sourdough",
+        "price": 10
+      },
+      "checkedDate": "2026-12-15",
+      "cuisine": "Bakery-café / brunch",
+      "dietary": [
+        "vegetarian options"
+      ],
+      "name": "Nelson the Seagull",
+      "neighbourhood": "Gastown",
+      "priceBand": "$ — toast plates and sandwiches mostly $10-$18",
+      "signatureDish": {
+        "name": "Avocado Toast with 2 Poached Eggs",
+        "note": "Really a showcase for the house sourdough baked on site since 2011. The avocado and eggs are simple; the thick, tangy loaf underneath is why people queue, and it leads the café's most-ordered list.",
+        "price": 18
+      },
+      "sourceNote": "Prices from the merchant-set DoorDash menu checked 2026-12-15; that menu notes delivery and pickup prices may differ, so confirm in store. Check allergens with the café."
+    },
+    {
+      "address": "1719 Robson Street, Vancouver, BC V6G 1C9",
+      "alsoOrder": [
+        {
+          "name": "Shanghai Fried Noodles",
+          "price": 21.8
+        },
+        {
+          "name": "Steamed Shrimp, Scallop, & Pork Soup Dumplings (6)",
+          "price": 16.05
+        }
+      ],
+      "budgetPick": {
+        "name": "Pan Fried Pork Buns (3pcs)",
+        "price": 9.15
+      },
+      "checkedDate": "2026-12-15",
+      "cuisine": "Chinese / dumplings",
+      "dietary": [
+        "vegetarian options"
+      ],
+      "name": "Dinesty Dumpling House (Robson)",
+      "neighbourhood": "West End / Robson",
+      "priceBand": "$$ — dumpling baskets around $9-$16, noodles around $18-$22",
+      "signatureDish": {
+        "name": "Steamed Pork Soup Dumplings (6)",
+        "note": "Xiao long bao made in view of the Robson Street window, and the first item on the restaurant's most-ordered list. Order a basket before deciding on anything else; the broth is the point.",
+        "price": 14.9
+      },
+      "sourceNote": "Address and hours from Dinesty's own Robson page. Prices are the regular, non-promotional figures on the merchant-set DoorDash menu checked 2026-12-15, which notes delivery and pickup prices may differ; promotional special prices were not used. Check allergens with the restaurant."
     }
   ]
 }

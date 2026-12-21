@@ -1,5 +1,19 @@
 import type { MetadataRoute } from "next";
-import { getAllRestaurants, slugify } from "@/lib/restaurants";
+import {
+  cityPageCities,
+  getAllRestaurants,
+  michelinRestaurants,
+  restaurantsInCity,
+  slugify,
+  type Restaurant,
+} from "@/lib/restaurants";
+
+function latestChecked(entries: Restaurant[]): string {
+  return entries.reduce(
+    (latest, r) => (r.checkedDate > latest ? r.checkedDate : latest),
+    "2026-12-11",
+  );
+}
 
 const SITE_URL = "https://www.eatsicle.com";
 
@@ -8,10 +22,7 @@ const SITE_URL = "https://www.eatsicle.com";
 // (new Date() would make it dynamic with Cache Components enabled).
 export default function sitemap(): MetadataRoute.Sitemap {
   const restaurants = getAllRestaurants();
-  const latestChecked = restaurants.reduce(
-    (latest, r) => (r.checkedDate > latest ? r.checkedDate : latest),
-    "2026-12-11",
-  );
+  const newest = latestChecked(restaurants);
 
   const routes: Array<{
     path: string;
@@ -19,8 +30,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "weekly" | "monthly";
     lastModified: string;
   }> = [
-    { path: "", priority: 1, changeFrequency: "weekly", lastModified: latestChecked },
-    { path: "/about", priority: 0.5, changeFrequency: "monthly", lastModified: latestChecked },
+    { path: "", priority: 1, changeFrequency: "weekly", lastModified: newest },
+    { path: "/about", priority: 0.5, changeFrequency: "monthly", lastModified: newest },
+    {
+      path: "/michelin-starred-vancouver",
+      priority: 0.9,
+      changeFrequency: "weekly",
+      lastModified: latestChecked(michelinRestaurants()),
+    },
+    ...cityPageCities().map((city) => ({
+      path: `/city/${slugify(city)}`,
+      priority: 0.9,
+      changeFrequency: "weekly" as const,
+      lastModified: latestChecked(restaurantsInCity(city)),
+    })),
     ...restaurants.map((r) => ({
       path: `/restaurant/${slugify(r.name)}`,
       priority: 0.8,

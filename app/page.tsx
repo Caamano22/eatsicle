@@ -1,11 +1,15 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Explorer } from "@/components/Explorer";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 import {
+  cityPageCities,
   getAllRestaurants,
+  restaurantsInCity,
+  slugify,
   uniqueCities,
   uniqueCuisines,
   uniqueNeighbourhoods,
@@ -69,6 +73,32 @@ export default function HomePage() {
           <a href="/videos/eatsicle-explainer.mp4">Download it instead.</a>
         </video>
       </section>
+
+      <nav aria-label="Browse by city" className="mx-auto mt-2 max-w-3xl">
+        <h2 className="text-center text-xs font-bold uppercase tracking-wide text-muted">
+          Browse by city
+        </h2>
+        <ul className="mt-3 flex flex-wrap justify-center gap-2">
+          {cityPageCities().map((city) => (
+            <li key={city}>
+              <Link
+                href={`/city/${slugify(city)}`}
+                className="inline-block rounded-full border border-line bg-card px-3 py-1.5 text-sm font-semibold transition hover:border-accent"
+              >
+                {city} ({restaurantsInCity(city).length})
+              </Link>
+            </li>
+          ))}
+          <li>
+            <Link
+              href="/michelin-starred-vancouver"
+              className="inline-block rounded-full border border-line bg-card px-3 py-1.5 text-sm font-semibold transition hover:border-accent"
+            >
+              ★ Michelin-starred Vancouver (11)
+            </Link>
+          </li>
+        </ul>
+      </nav>
 
       <Explorer
         restaurants={restaurants}

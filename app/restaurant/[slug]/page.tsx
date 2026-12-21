@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
+  cityPageCities,
   formatPrice,
   getAllRestaurants,
   getRestaurant,
@@ -64,17 +65,31 @@ export default async function RestaurantPage({
         {r.name}
       </h1>
       <p className="mt-2 text-lg text-muted">
-        {r.neighbourhood}, {r.city} · {r.cuisine}
+        {r.neighbourhood},{" "}
+        {cityPageCities().includes(r.city) ? (
+          <Link
+            href={`/city/${slugify(r.city)}`}
+            className="font-semibold text-accent-dark underline underline-offset-2"
+          >
+            {r.city}
+          </Link>
+        ) : (
+          r.city
+        )}{" "}
+        · {r.cuisine}
       </p>
       {r.address && <p className="mt-1 text-muted">{r.address}</p>}
       {r.areaNote && <p className="mt-1 text-muted">{r.areaNote}</p>}
       <p className="mt-1 font-semibold">{r.priceBand}</p>
       {r.michelinStars && (
         <p className="mt-3">
-          <span className="rounded-full bg-accent-soft px-3 py-1 text-sm font-semibold text-accent-dark">
+          <Link
+            href="/michelin-starred-vancouver"
+            className="inline-block rounded-full bg-accent-soft px-3 py-1 text-sm font-semibold text-accent-dark transition hover:underline"
+          >
             {"★".repeat(r.michelinStars)} Michelin Guide{" "}
             {r.michelinStars === 2 ? "two stars" : "one star"} (2026)
-          </span>
+          </Link>
         </p>
       )}
 

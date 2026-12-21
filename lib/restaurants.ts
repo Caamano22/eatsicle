@@ -114,3 +114,40 @@ export function uniqueNeighbourhoods(): string[] {
 export function uniqueCuisines(): string[] {
   return [...new Set(restaurants.map((r) => r.cuisine))].sort();
 }
+
+/** Every entry serving a city: its own restaurants plus chains located there. */
+export function restaurantsInCity(city: string): Restaurant[] {
+  return restaurants
+    .filter(
+      (r) => r.city === city || r.locations?.some((l) => l.city === city),
+    )
+    .sort((a, b) => {
+      // The city's own restaurants first, then chains that serve it.
+      const aOwn = a.city === city && !a.locations ? 0 : 1;
+      const bOwn = b.city === city && !b.locations ? 0 : 1;
+      return aOwn - bOwn || a.name.localeCompare(b.name);
+    });
+}
+
+/**
+ * Cities with enough entries to carry their own page. Thinner cities stay
+ * reachable through the homepage filter and gain a page automatically once
+ * a weekly batch takes them to the threshold.
+ */
+export const MIN_CITY_PAGE_ENTRIES = 3;
+
+export function cityPageCities(): string[] {
+  return uniqueCities().filter(
+    (city) => restaurantsInCity(city).length >= MIN_CITY_PAGE_ENTRIES,
+  );
+}
+
+export function michelinRestaurants(): Restaurant[] {
+  return restaurants
+    .filter((r) => r.michelinStars)
+    .sort(
+      (a, b) =>
+        (b.michelinStars ?? 0) - (a.michelinStars ?? 0) ||
+        a.name.localeCompare(b.name),
+    );
+}

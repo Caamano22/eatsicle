@@ -26,6 +26,7 @@ function matchesSearch(r: Restaurant, q: string): boolean {
   const haystack = [
     r.name,
     r.cuisine,
+    r.city,
     r.neighbourhood,
     r.signatureDish.name,
     ...r.alsoOrder.map((d) => d.name),
@@ -72,7 +73,7 @@ function RestaurantCard({ r }: { r: Restaurant }) {
         </span>
       </div>
       <p className="mt-1 text-sm text-muted">
-        {r.neighbourhood} · {r.cuisine}
+        {r.city} · {r.neighbourhood} · {r.cuisine}
       </p>
       <p className="mt-1 text-xs text-muted">{r.priceBand}</p>
 
@@ -111,14 +112,17 @@ function RestaurantCard({ r }: { r: Restaurant }) {
 
 export function Explorer({
   restaurants,
+  cities,
   neighbourhoods,
   cuisines,
 }: {
   restaurants: Restaurant[];
+  cities: string[];
   neighbourhoods: string[];
   cuisines: string[];
 }) {
   const [query, setQuery] = useState("");
+  const [city, setCity] = useState("");
   const [neighbourhood, setNeighbourhood] = useState("");
   const [cuisine, setCuisine] = useState("");
   const [tiers, setTiers] = useState<Set<number>>(new Set());
@@ -135,6 +139,7 @@ export function Explorer({
     () =>
       restaurants.filter((r) => {
         if (query && !matchesSearch(r, query)) return false;
+        if (city && r.city !== city) return false;
         if (neighbourhood && r.neighbourhood !== neighbourhood) return false;
         if (cuisine && r.cuisine !== cuisine) return false;
         if (tiers.size > 0 && !tiers.has(priceTier(r))) return false;
@@ -146,11 +151,11 @@ export function Explorer({
         }
         return true;
       }),
-    [restaurants, query, neighbourhood, cuisine, tiers, dietary],
+    [restaurants, query, city, neighbourhood, cuisine, tiers, dietary],
   );
 
   const hasFilters =
-    query || neighbourhood || cuisine || tiers.size > 0 || dietary.size > 0;
+    query || city || neighbourhood || cuisine || tiers.size > 0 || dietary.size > 0;
 
   const chipBase =
     "rounded-full border px-3 py-1.5 text-sm font-semibold transition";
@@ -160,8 +165,8 @@ export function Explorer({
   return (
     <section className="pb-4 pt-6">
       <div className="rounded-2xl border border-line bg-cream/60 p-4 sm:p-5">
-        <div className="grid gap-3 md:grid-cols-3">
-          <label className="block md:col-span-1">
+        <div className="grid gap-3 md:grid-cols-2 lg:grid-cols-4">
+          <label className="block">
             <span className="sr-only">Search restaurants and dishes</span>
             <input
               type="search"
@@ -172,6 +177,24 @@ export function Explorer({
             />
           </label>
           <label className="block">
+            <span className="sr-only">City</span>
+            <select
+              value={city}
+              onChange={(e) => {
+                setCity(e.target.value);
+                setNeighbourhood("");
+              }}
+              className="w-full rounded-xl border border-line bg-card px-3 py-2.5 text-sm outline-none focus:border-accent"
+            >
+              <option value="">All cities</option>
+              {cities.map((c) => (
+                <option key={c} value={c}>
+                  {c}
+                </option>
+              ))}
+            </select>
+          </label>
+          <label className="block">
             <span className="sr-only">Neighbourhood</span>
             <select
               value={neighbourhood}
@@ -179,7 +202,16 @@ export function Explorer({
               className="w-full rounded-xl border border-line bg-card px-3 py-2.5 text-sm outline-none focus:border-accent"
             >
               <option value="">All neighbourhoods</option>
-              {neighbourhoods.map((n) => (
+              {(city
+                ? [
+                    ...new Set(
+                      restaurants
+                        .filter((r) => r.city === city)
+                        .map((r) => r.neighbourhood),
+                    ),
+                  ].sort()
+                : neighbourhoods
+              ).map((n) => (
                 <option key={n} value={n}>
                   {n}
                 </option>
@@ -237,6 +269,7 @@ export function Explorer({
               type="button"
               onClick={() => {
                 setQuery("");
+                setCity("");
                 setNeighbourhood("");
                 setCuisine("");
                 setTiers(new Set());
@@ -252,7 +285,7 @@ export function Explorer({
 
       <p className="mt-6 text-sm font-semibold text-muted" role="status">
         {filtered.length === restaurants.length
-          ? `${restaurants.length} Vancouver restaurants`
+          ? `${restaurants.length} Lower Mainland restaurants`
           : `${filtered.length} of ${restaurants.length} restaurants`}
       </p>
 

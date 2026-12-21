@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "How Eatsicle Picks Vancouver's Signature Dishes | Eatsicle",
+  title: "How Eatsicle Picks the Lower Mainland's Signature Dishes | Eatsicle",
   alternates: { canonical: "/about" },
   description:
-    "How Eatsicle chooses each Vancouver restaurant's signature dish, where the prices come from, and what to know about dietary notes and allergies.",
+    "How Eatsicle chooses each Lower Mainland restaurant's signature dish, where the prices come from, and what to know about dietary notes and allergies.",
 };
 
 export default function AboutPage() {
@@ -60,11 +60,14 @@ export default function AboutPage() {
       </section>
 
       <section className="mt-8 space-y-4 leading-relaxed">
-        <h2 className="font-display text-2xl">Vancouver first</h2>
+        <h2 className="font-display text-2xl">The Lower Mainland, one city at a time</h2>
         <p>
-          Eatsicle starts in Vancouver, BC — one city, done properly, before
-          anywhere else. More restaurants are added in batches, each one
-          checked the same way.
+          Eatsicle started in Vancouver, BC and now covers the Lower
+          Mainland — Surrey, Burnaby, Richmond, Coquitlam, Port Coquitlam,
+          Port Moody, Langley, Maple Ridge, North Vancouver and West
+          Vancouver. Each city gets done properly before the guide moves on.
+          More restaurants are added in batches, each one checked the same
+          way.
         </p>
       </section>
     </div>

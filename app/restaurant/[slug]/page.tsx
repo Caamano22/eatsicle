@@ -20,8 +20,8 @@ export async function generateMetadata({
   const { slug } = await params;
   const r = getRestaurant(slug);
   if (!r) return { title: "Restaurant not found — Eatsicle" };
-  const title = `${r.name} Vancouver — the dish to order: ${r.signatureDish.name}`;
-  const description = `${r.name} in ${r.neighbourhood}, Vancouver (${r.cuisine}): the dish to order is ${r.signatureDish.name}${r.signatureDish.price !== null ? ` (${formatPrice(r.signatureDish.price)})` : ""}. ${r.signatureDish.note}`;
+  const title = `${r.name} ${r.city} — the dish to order: ${r.signatureDish.name}`;
+  const description = `${r.name} in ${r.neighbourhood}, ${r.city} (${r.cuisine}): the dish to order is ${r.signatureDish.name}${r.signatureDish.price !== null ? ` (${formatPrice(r.signatureDish.price)})` : ""}. ${r.signatureDish.note}`;
   return {
     title,
     description,
@@ -57,7 +57,7 @@ export default async function RestaurantPage({
         {r.name}
       </h1>
       <p className="mt-2 text-lg text-muted">
-        {r.neighbourhood} · {r.cuisine}
+        {r.neighbourhood}, {r.city} · {r.cuisine}
       </p>
       {r.address && <p className="mt-1 text-muted">{r.address}</p>}
       {r.areaNote && <p className="mt-1 text-muted">{r.areaNote}</p>}

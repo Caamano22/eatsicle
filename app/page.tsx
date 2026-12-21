@@ -6,6 +6,7 @@ export const metadata: Metadata = {
 };
 import {
   getAllRestaurants,
+  uniqueCities,
   uniqueCuisines,
   uniqueNeighbourhoods,
 } from "@/lib/restaurants";
@@ -26,10 +27,12 @@ export default function HomePage() {
           The dish everyone&apos;s actually there for.
         </h1>
         <p className="mx-auto mt-4 max-w-2xl text-base text-muted sm:text-lg">
-          A curated Vancouver guide to each restaurant&apos;s signature dish —
-          the one guides and reviewers name again and again — with the price,
-          what else to order, and a budget pick, checked against published
-          menus.
+          A curated guide to the Lower Mainland&apos;s signature dishes — the
+          one dish guides and reviewers name again and again at each
+          restaurant — with the price, what else to order, and a budget pick,
+          checked against published menus. Now covering Vancouver, Burnaby,
+          Richmond, Surrey, the Tri-Cities, the North Shore, Langley and
+          Maple Ridge.
         </p>
       </section>
 
@@ -69,6 +72,7 @@ export default function HomePage() {
 
       <Explorer
         restaurants={restaurants}
+        cities={uniqueCities()}
         neighbourhoods={uniqueNeighbourhoods()}
         cuisines={uniqueCuisines()}
       />

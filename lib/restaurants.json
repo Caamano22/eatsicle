@@ -1,7 +1,6 @@
 {
-  "built": "2026-12-15",
-  "city": "Vancouver, BC",
-  "count": 30,
+  "built": "2026-12-20",
+  "count": 35,
   "restaurants": [
     {
       "alsoOrder": [
@@ -22,6 +21,7 @@
       "cuisine": "Cambodian-Vietnamese",
       "dietary": [],
       "name": "Phnom Penh",
+      "city": "Vancouver",
       "neighbourhood": "Chinatown",
       "priceBand": "$$ — most dishes $15–26, about $20–45 per person",
       "signatureDish": {
@@ -50,6 +50,7 @@
       "cuisine": "Japanese (aburi sushi)",
       "dietary": [],
       "name": "Miku",
+      "city": "Vancouver",
       "neighbourhood": "Coal Harbour",
       "priceBand": "$$$$ — dinner about $80–120 per person; lunch bentos $26–32",
       "signatureDish": {
@@ -80,6 +81,7 @@
         "gluten-free options (house-made gluten-free pasta available for pasta dishes, +$5)"
       ],
       "name": "Ask for Luigi",
+      "city": "Vancouver",
       "neighbourhood": "Railtown",
       "priceBand": "$$$ — handmade pastas $25–37, starters $11–36",
       "signatureDish": {
@@ -111,6 +113,7 @@
         "vegan options"
       ],
       "name": "Vij's",
+      "city": "Vancouver",
       "neighbourhood": "Cambie Village",
       "priceBand": "$$, roughly $58 per person",
       "signatureDish": {
@@ -138,6 +141,7 @@
         "vegetarian-friendly options"
       ],
       "name": "Tojo's",
+      "city": "Vancouver",
       "neighbourhood": "Fairview",
       "priceBand": "$$$$, omakase menus run about $120-$330 per person",
       "signatureDish": {
@@ -168,6 +172,7 @@
         "gluten-free options"
       ],
       "name": "Savio Volpe",
+      "city": "Vancouver",
       "neighbourhood": "Fraserhood",
       "priceBand": "$$, roughly $31-$50 per person",
       "signatureDish": {
@@ -197,6 +202,7 @@
         "gluten-free options"
       ],
       "name": "The Acorn",
+      "city": "Vancouver",
       "neighbourhood": "Mount Pleasant",
       "priceBand": "$$$, roughly $45-$90 per person",
       "signatureDish": {
@@ -225,6 +231,7 @@
       "cuisine": "Japanese (izakaya)",
       "dietary": [],
       "name": "Kingyo",
+      "city": "Vancouver",
       "neighbourhood": "West End",
       "priceBand": "$$, roughly $31-$50 per person",
       "signatureDish": {
@@ -256,6 +263,7 @@
         "gluten-free (celiac-friendly) options"
       ],
       "name": "Bao Bei",
+      "city": "Vancouver",
       "neighbourhood": "Chinatown",
       "priceBand": "$$$, roughly $45-$90 per person",
       "signatureDish": {
@@ -284,6 +292,7 @@
       "cuisine": "Belgian",
       "dietary": [],
       "name": "Chambar",
+      "city": "Vancouver",
       "neighbourhood": "Crosstown",
       "priceBand": "$$$, mains run $30-$49 (four-course set menu $90)",
       "signatureDish": {
@@ -315,6 +324,7 @@
         "vegetarian options (dedicated vegetarian sandwich section: eggplant parmesan, grilled cheese)"
       ],
       "name": "Meat & Bread",
+      "city": "Vancouver",
       "neighbourhood": "Gastown",
       "priceBand": "$ — about $14–20 per person (sandwiches $14–$17.50, soups and salads $7)",
       "signatureDish": {
@@ -347,6 +357,7 @@
         "vegetarian options (full veggie hot dog lineup, including Veggie Terimayo and Veggie Okonomi)"
       ],
       "name": "Japadog",
+      "city": "Vancouver",
       "neighbourhood": "Downtown",
       "priceBand": "$ — about $9–16 per person (most specialty dogs $9–13)",
       "signatureDish": {
@@ -379,6 +390,7 @@
         "vegetarian options (enfrijolada bean, rajas poblano and hongos huitlacoche mushroom tacos at $7.50)"
       ],
       "name": "La Taqueria",
+      "city": "Vancouver",
       "neighbourhood": "Mount Pleasant",
       "priceBand": "$ — about $16–24 per person (single tacos $7.50–$9.75 on house-made tortillas)",
       "signatureDish": {
@@ -410,6 +422,7 @@
         "vegetarian options (dedicated vegetarian versions of mains, including Veg Paella, Veg Tagine and a veggie burger)"
       ],
       "name": "Medina",
+      "city": "Vancouver",
       "neighbourhood": "Downtown",
       "priceBand": "$$ — about $25–40 per person (mains roughly $18–$27; the waffle itself is $4.20)",
       "signatureDish": {
@@ -442,6 +455,7 @@
         "vegetarian options (dan-dan noodles listed as available vegetarian; vegetable and tofu soup noodles on the menu)"
       ],
       "name": "Peaceful Restaurant",
+      "city": "Vancouver",
       "neighbourhood": "Fairview",
       "priceBand": "$ — about $13–25 per person (noodle bowls $15.95, dim sum $12.95–$14.95, mains up to $24.95)",
       "signatureDish": {
@@ -471,6 +485,7 @@
       "cuisine": "Seafood shack (BC fish & chips and tacones)",
       "dietary": [],
       "name": "Go Fish",
+      "city": "Vancouver",
       "neighbourhood": "Granville Island",
       "priceBand": "$ — about $15–25 per person (fish & chips $16–$32 depending on fish and pieces)",
       "signatureDish": {
@@ -504,6 +519,7 @@
         "gluten-free options (Ocho location menu lists gluten-free items)"
       ],
       "name": "Tacofino",
+      "city": "Vancouver",
       "neighbourhood": "Multiple locations",
       "priceBand": "$ — about $10–21 per person (tacos $8–$10, burritos $16.50–$20.35)",
       "signatureDish": {
@@ -534,6 +550,7 @@
         "vegetarian options"
       ],
       "name": "Blue Water Cafe",
+      "city": "Vancouver",
       "neighbourhood": "Yaletown",
       "priceBand": "$$$$ — roughly $100–150 per person at dinner",
       "signatureDish": {
@@ -562,6 +579,7 @@
       "cuisine": "Contemporary Canadian",
       "dietary": [],
       "name": "Hawksworth",
+      "city": "Vancouver",
       "neighbourhood": "Downtown",
       "priceBand": "$$$$ — à la carte mains $29–$66; expect $100+ per person",
       "signatureDish": {
@@ -590,6 +608,7 @@
       "cuisine": "Contemporary Canadian (seasonal, produce-led)",
       "dietary": [],
       "name": "Published on Main",
+      "city": "Vancouver",
       "neighbourhood": "Mount Pleasant",
       "priceBand": "$$$$ — Harvest tasting menu $170 per person; roughly $120–$180 per person",
       "signatureDish": {
@@ -618,6 +637,7 @@
       "cuisine": "Japanese-Italian",
       "dietary": [],
       "name": "Kissa Tanto",
+      "city": "Vancouver",
       "neighbourhood": "Chinatown",
       "priceBand": "$$$$ — pastas $37–$52, mains up to $65; roughly $90–$180 per person",
       "signatureDish": {
@@ -639,6 +659,7 @@
       "cuisine": "Contemporary Canadian (tasting menu only)",
       "dietary": [],
       "name": "AnnaLena",
+      "city": "Vancouver",
       "neighbourhood": "Kitsilano",
       "priceBand": "$$$$ — tasting menu $198 per person",
       "signatureDish": {
@@ -670,6 +691,7 @@
         "vegetarian options"
       ],
       "name": "Salmon n' Bannock",
+      "city": "Vancouver",
       "neighbourhood": "Fairview",
       "priceBand": "$$ — dinner mains $28–$45; roughly $25–$45 per person",
       "signatureDish": {
@@ -701,6 +723,7 @@
         "gluten-free options"
       ],
       "name": "Anh and Chi",
+      "city": "Vancouver",
       "neighbourhood": "Mount Pleasant",
       "priceBand": "$$ — roughly $20–$40 per person",
       "signatureDish": {
@@ -734,6 +757,7 @@
         "gluten-free options"
       ],
       "name": "Tayybeh",
+      "city": "Vancouver",
       "neighbourhood": "Mount Pleasant",
       "priceBand": "$$ — most dishes under $30; roughly $20–$30 per person",
       "signatureDish": {
@@ -765,6 +789,7 @@
         "gluten-free options (fried chicken and many sides marked gluten-free; gluten-free sandwich buns available)"
       ],
       "name": "Juke Fried Chicken",
+      "city": "Vancouver",
       "neighbourhood": "Chinatown",
       "priceBand": "$ — most single orders $7.40–$18.15; sharing meals higher",
       "signatureDish": {
@@ -798,6 +823,7 @@
         "gluten-free options (tom kha coconut mushroom soup lists a gluten-free option)"
       ],
       "name": "Maenam",
+      "city": "Vancouver",
       "neighbourhood": "Kitsilano",
       "priceBand": "$$$ — dinner starters $24–38, mains $38–54",
       "signatureDish": {
@@ -829,6 +855,7 @@
         "vegetarian options"
       ],
       "name": "Burgoo",
+      "city": "Vancouver",
       "neighbourhood": "Mount Pleasant",
       "priceBand": "$$ — most mains in the high teens to $30",
       "signatureDish": {
@@ -860,6 +887,7 @@
         "vegetarian options"
       ],
       "name": "Nelson the Seagull",
+      "city": "Vancouver",
       "neighbourhood": "Gastown",
       "priceBand": "$ — toast plates and sandwiches mostly $10-$18",
       "signatureDish": {
@@ -891,6 +919,7 @@
         "vegetarian options"
       ],
       "name": "Dinesty Dumpling House (Robson)",
+      "city": "Vancouver",
       "neighbourhood": "West End / Robson",
       "priceBand": "$$ — dumpling baskets around $9-$16, noodles around $18-$22",
       "signatureDish": {
@@ -899,6 +928,166 @@
         "price": 14.9
       },
       "sourceNote": "Address and hours from Dinesty's own Robson page. Prices are the regular, non-promotional figures on the merchant-set DoorDash menu checked 2026-12-15, which notes delivery and pickup prices may differ; promotional special prices were not used. Check allergens with the restaurant."
+    },
+    {
+      "address": "4260 Hastings St, Burnaby, BC V5C 2J6",
+      "alsoOrder": [
+        {
+          "name": "Lasagna",
+          "price": 30
+        },
+        {
+          "name": "Linguine Pescatore",
+          "price": 32
+        }
+      ],
+      "budgetPick": {
+        "name": "Caesar Salad (small)",
+        "price": 15
+      },
+      "checkedDate": "2026-12-20",
+      "city": "Burnaby",
+      "cuisine": "Italian (pasta bar)",
+      "dietary": [
+        "vegetarian options (a dedicated vegetarian dishes section on the menu)",
+        "gluten-free options (risotto listed with a gluten-free option)"
+      ],
+      "name": "Anton's Pasta Bar",
+      "neighbourhood": "Burnaby Heights",
+      "priceBand": "$$ — nearly every pasta $28–29, seafood and baked dishes $30–33, about $30–45 per person",
+      "signatureDish": {
+        "name": "Penne Antonio",
+        "note": "Chicken, mushroom, fresh tomato and feta in a dill pesto cream sauce; the pasta named for founder Anton himself, at a North Burnaby institution famous since the 1980s for plates so large that leftovers are a given and lineups form before opening.",
+        "price": 29
+      },
+      "sourceNote": "Current menu via ForkLocal's Anton's Pasta Bar listing (crawled Dec 2026), cross-checked against a Dec 8, 2026 Burnaby restaurant roundup working from the official menu; the restaurant's own site confirms the address and that it is open"
+    },
+    {
+      "address": "101–4600 No. 3 Road, Richmond, BC V6X 2C2",
+      "alsoOrder": [
+        {
+          "name": "Steamed Salty Egg Yolk Lava Buns",
+          "price": 12.88
+        },
+        {
+          "name": "Shrimp & Matsutake Dumplings",
+          "price": 12.88
+        }
+      ],
+      "budgetPick": {
+        "name": "Deep-fried Chinese Donut",
+        "price": 6.38
+      },
+      "checkedDate": "2026-12-20",
+      "city": "Richmond",
+      "cuisine": "Chinese (Cantonese dim sum and seafood)",
+      "dietary": [],
+      "name": "Chef Tony Seafood Restaurant",
+      "neighbourhood": "City Centre",
+      "priceBand": "$$$ — dim sum baskets $11.48–12.88, larger kitchen dishes $15–40, roughly $35–60 per person",
+      "signatureDish": {
+        "name": "Black Truffle, Pork & Shrimp Dumplings (Siu Mai)",
+        "note": "Siu mai crowned with black truffle, the inventive dim sum item Tourism Richmond and local dim sum guides name as this Empire Centre room's signature; it also tops the restaurant's own most-liked list on its delivery menu.",
+        "price": 12.88
+      },
+      "sourceNote": "Tourism Richmond's best dim sum guide for the signature-dish consensus; prices from the merchant-set DoorDash menu (crawled Dec 2026); the restaurant's own site (cheftonycanada.com) is live with the Empire Centre address and reservations line, confirming it is open"
+    },
+    {
+      "address": "13483 72 Ave, Surrey, BC V3W 2N7",
+      "alsoOrder": [
+        {
+          "name": "Chateaubriand (per person, tableside)",
+          "price": 75
+        },
+        {
+          "name": "Rack of Lamb",
+          "price": 60
+        }
+      ],
+      "budgetPick": {
+        "name": "Soup of the Day",
+        "price": 16
+      },
+      "checkedDate": "2026-12-20",
+      "city": "Surrey",
+      "cuisine": "French",
+      "dietary": [
+        "vegetarian options (bruschetta, beet salad and butternut squash ravioli labelled vegetarian on the menu)"
+      ],
+      "name": "Old Surrey Restaurant",
+      "neighbourhood": "Newton",
+      "priceBand": "$$$ — starters $16–25, mains $25–75, about $60–90 per person",
+      "signatureDish": {
+        "name": "Tableside Caesar Salad (per person)",
+        "note": "Romaine with grated Emmental and Parmesan, the dressing built and the salad tossed at your table for two or more; the tableside ritual this 1974 heritage-house dining room is best known for, called the standout by OpenTable's diner guides.",
+        "price": 23
+      },
+      "sourceNote": "Full menu with prices via MenuRadar's Old Surrey listing, checked Oct 17, 2026; OpenTable profile and diner reviews for the tableside-Caesar consensus; the restaurant's own site shows current hours and holiday programming, confirming it is open"
+    },
+    {
+      "address": "91 Lonsdale Ave, North Vancouver, BC V7M 2E5",
+      "alsoOrder": [
+        {
+          "name": "Shucked Oysters (half dozen)",
+          "price": 14
+        },
+        {
+          "name": "BC Wild Sockeye Salmon Wellington",
+          "price": 34
+        }
+      ],
+      "budgetPick": {
+        "name": "Clam Chowder",
+        "price": 12
+      },
+      "checkedDate": "2026-12-20",
+      "city": "North Vancouver",
+      "cuisine": "Seafood (West Coast)",
+      "dietary": [
+        "gluten-free options (much of the menu is marked GF, including the paella, oysters and several seafood mains)"
+      ],
+      "name": "Fishworks",
+      "neighbourhood": "Lower Lonsdale",
+      "priceBand": "$$$ — seafood mains $32–38, pastas $28–36, about $45–70 per person",
+      "signatureDish": {
+        "name": "Fishworks Paella",
+        "note": "Saffron rice loaded with clams, mussels, chorizo, chicken and prawns; the dish that carries the restaurant's own name and the one North Shore guides point to first at this heritage-building seafood room a block up from Lonsdale Quay.",
+        "price": 34
+      },
+      "sourceNote": "The restaurant's own dinner menu at fishworks.ca, crawled Dec 20, 2026, for all prices and the GF markings; North Van Guide's 2026 Fishworks profile for the paella consensus and current hours"
+    },
+    {
+      "address": "301–403 North Rd, Coquitlam, BC V3K 3V9",
+      "alsoOrder": [
+        {
+          "name": "LA Galbi (marinated beef short ribs)",
+          "price": 43
+        },
+        {
+          "name": "Haemul-Pajeon (seafood pancake)",
+          "price": 24
+        }
+      ],
+      "budgetPick": {
+        "name": "Kimchi Jjigae",
+        "price": 18
+      },
+      "checkedDate": "2026-12-20",
+      "city": "Coquitlam",
+      "cuisine": "Korean (barbecue)",
+      "dietary": [
+        "vegetarian options (tofu bibimbap and vegetable dishes on the menu)"
+      ],
+      "name": "Insadong Korean Restaurant",
+      "neighbourhood": "North Road (Koreatown)",
+      "priceBand": "$$ — barbecue dishes $29–54, soups and rice dishes $18–25, about $25–45 per person",
+      "signatureDish": {
+        "name": "Beef Bulgogi (So Bulgogi)",
+        "note": "Thin-sliced beef in a soy, sesame and pear marinade, grilled for the table with rice and side dishes; local Korean-food guides name the marinated bulgogi the signature draw of this long-running North Road Koreatown room.",
+        "price": 36
+      },
+      "sourceNote": "Prices from the merchant-set DoorDash and Uber Eats menus (crawled Dec 2026), which agree with each other; VanCity Guide's Insadong profile (reviewed Apr 19, 2026) for the signature-dish consensus, address and hours"
     }
-  ]
+  ],
+  "region": "Lower Mainland, BC"
 }

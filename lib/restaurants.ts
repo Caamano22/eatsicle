@@ -11,6 +11,7 @@ export interface SignatureDish extends Dish {
 
 export interface Restaurant {
   name: string;
+  city: string;
   neighbourhood: string;
   address?: string;
   areaNote?: string;
@@ -75,6 +76,10 @@ export function dietaryFlags(r: Restaurant): DietaryFlags {
 /** 23.95 -> "$23.95", 35.5 -> "$35.50", 23 -> "$23.00" */
 export function formatPrice(price: number): string {
   return `$${price.toFixed(2)}`;
+}
+
+export function uniqueCities(): string[] {
+  return [...new Set(restaurants.map((r) => r.city))].sort();
 }
 
 export function uniqueNeighbourhoods(): string[] {

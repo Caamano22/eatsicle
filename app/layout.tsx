@@ -16,14 +16,14 @@ const lilita = Lilita_One({
 });
 
 export const metadata: Metadata = {
-  title: "What to Order at Vancouver Restaurants | Eatsicle",
+  title: "What to Order at Lower Mainland Restaurants | Eatsicle",
   description:
-    "A curated Vancouver guide to the one dish to order at every restaurant: the signature dish locals and reviewers name again and again, with prices, budget picks and dietary notes — each entry checked against published menus.",
+    "A curated guide to the one dish to order at every restaurant across Vancouver and the Lower Mainland: the signature dish locals and reviewers name again and again, with prices, budget picks and dietary notes — each entry checked against published menus.",
   metadataBase: new URL("https://www.eatsicle.com"),
   openGraph: {
     title: "Eatsicle — The dish everyone's actually there for",
     description:
-      "The dish everyone's actually there for — a curated guide to Vancouver's signature dishes.",
+      "The dish everyone's actually there for — a curated guide to the Lower Mainland's signature dishes.",
     type: "website",
   },
 };

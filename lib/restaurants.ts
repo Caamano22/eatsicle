@@ -90,11 +90,25 @@ export function formatPrice(price: number): string {
 }
 
 export function uniqueCities(): string[] {
-  return [...new Set(restaurants.map((r) => r.city))].sort();
+  return [
+    ...new Set(
+      restaurants.flatMap((r) => [
+        r.city,
+        ...(r.locations ?? []).map((l) => l.city),
+      ]),
+    ),
+  ].sort();
 }
 
 export function uniqueNeighbourhoods(): string[] {
-  return [...new Set(restaurants.map((r) => r.neighbourhood))].sort();
+  return [
+    ...new Set(
+      restaurants.flatMap((r) => [
+        r.neighbourhood,
+        ...(r.locations ?? []).map((l) => l.neighbourhood),
+      ]),
+    ),
+  ].sort();
 }
 
 export function uniqueCuisines(): string[] {

@@ -1,6 +1,6 @@
 {
   "built": "2026-12-20",
-  "count": 54,
+  "count": 57,
   "restaurants": [
     {
       "alsoOrder": [
@@ -1220,6 +1220,12 @@
           "city": "West Vancouver",
           "name": "Cactus Club Cafe — Park Royal Mall",
           "neighbourhood": "Park Royal"
+        },
+        {
+          "name": "Cactus Club Cafe — Scott Road",
+          "city": "Delta",
+          "neighbourhood": "North Delta (Scott Road)",
+          "address": "7907 120th Street"
         }
       ]
     },
@@ -1459,6 +1465,24 @@
           "city": "Vancouver",
           "name": "Browns Socialhouse — Queen Elizabeth Theatre",
           "neighbourhood": "Downtown"
+        },
+        {
+          "name": "Browns Socialhouse — Sunshine Hills",
+          "city": "Delta",
+          "neighbourhood": "Sunshine Hills (North Delta)",
+          "address": "6485 120th Street"
+        },
+        {
+          "name": "Browns Socialhouse — Tsawwassen",
+          "city": "Delta",
+          "neighbourhood": "Tsawwassen",
+          "address": "1665 56th Street"
+        },
+        {
+          "name": "Browns Socialhouse — Brewery District",
+          "city": "New Westminster",
+          "neighbourhood": "Brewery District",
+          "address": "296 East Columbia Street"
         }
       ]
     },
@@ -1740,6 +1764,24 @@
           "city": "Vancouver",
           "name": "White Spot Kitsilano",
           "neighbourhood": "Kitsilano"
+        },
+        {
+          "name": "White Spot Delta (Scott Road & 72nd)",
+          "city": "Delta",
+          "neighbourhood": "North Delta (Scott Road)",
+          "address": "7207 120th Street"
+        },
+        {
+          "name": "White Spot Tsawwassen",
+          "city": "Delta",
+          "neighbourhood": "Tsawwassen",
+          "address": "1199 56th Street"
+        },
+        {
+          "name": "White Spot New Westminster",
+          "city": "New Westminster",
+          "neighbourhood": "Uptown",
+          "address": "610 6th Street"
         }
       ]
     },
@@ -2130,6 +2172,105 @@
         "price": 22
       },
       "sourceNote": "Prices from the merchant-set DoorDash menu for the Scott Road location, crawled Dec 2026 (delivery prices may differ from dine-in); butter chicken is the menu's most-ordered feature dish and the restaurant is confirmed open, serving daily until 1 a.m. The Scott Road building sits just on the Delta side of the Surrey border, anchoring the Surrey Scott Road corridor."
+    },
+    {
+      "name": "Piva Modern Italian",
+      "city": "New Westminster",
+      "neighbourhood": "Downtown",
+      "address": "787 Columbia St, New Westminster, BC V3M 1B6",
+      "cuisine": "Italian",
+      "priceBand": "$$ — pastas $30–34, pizzas $24–28, mains $40–58, about $35–60 per person",
+      "signatureDish": {
+        "name": "Gnocchi Cardinale",
+        "price": 32,
+        "note": "Potato gnocchi with chicken, oven-dried tomato, peas and mozzarella in a vodka rosé sauce; the plate local Italian-restaurant roundups call Piva's famous dish, and the one regulars come back to Columbia Street for."
+      },
+      "alsoOrder": [
+        {
+          "name": "Bolognese",
+          "price": 30
+        },
+        {
+          "name": "Carbonara",
+          "price": 32
+        }
+      ],
+      "budgetPick": {
+        "name": "Focaccia",
+        "price": 8
+      },
+      "dietary": [
+        "vegetarian options (menu marks vegetarian dishes with a V; a separate vegetarian menu is available on request)",
+        "gluten-free options (menu marks GF dishes; gluten-free pasta available for +$5)"
+      ],
+      "sourceNote": "Prices from Piva's own dinner menu at pivarestaurant.ca, checked Dec 20, 2026; signature dish per Bites Along's New Westminster Italian roundup and local reviewer coverage; confirmed open with daily hours at 787 Columbia St",
+      "checkedDate": "2026-12-20"
+    },
+    {
+      "name": "El Santo",
+      "city": "New Westminster",
+      "neighbourhood": "Downtown",
+      "address": "680 Columbia St, New Westminster, BC V3M 1A9",
+      "cuisine": "Mexican",
+      "priceBand": "$ — tacos $25 an order, burritos and tortas $17, larger plates $24–29, about $20–35 per person",
+      "signatureDish": {
+        "name": "Quesabirrias",
+        "price": 28,
+        "note": "Crisp tacos folded around braised beef and a blend of local cheeses, with onion, cilantro and a rich consommé for dipping; a featured item on El Santo's own menus and the dish reviewers single out — one called it among the best quesabirrias in the Lower Mainland."
+      },
+      "alsoOrder": [
+        {
+          "name": "Barbacoa Tacos",
+          "price": 25
+        },
+        {
+          "name": "Pastor Tacos",
+          "price": 25
+        }
+      ],
+      "budgetPick": {
+        "name": "Sopa Azteca",
+        "price": 12
+      },
+      "dietary": [
+        "gluten-free options (most tacos and several plates are marked GF on the menu)",
+        "vegetarian options (Verduras and Bruselas tacos and vegetarian burritos)"
+      ],
+      "sourceNote": "Prices from El Santo's merchant-set DoorDash menu (prices set directly by the merchant; delivery prices may differ from dine-in), checked Dec 20, 2026; confirmed open with daily hours at 680 Columbia St",
+      "checkedDate": "2026-12-20"
+    },
+    {
+      "name": "Longtail Kitchen",
+      "city": "New Westminster",
+      "neighbourhood": "Quayside (River Market)",
+      "address": "116 – 810 Quayside Dr, New Westminster, BC V3M 6B9",
+      "cuisine": "Thai (street food)",
+      "priceBand": "$ — noodles and rice dishes $19–24, snacks $9–16, about $15–25 per person",
+      "signatureDish": {
+        "name": "Pad Thai Prawns",
+        "price": 21,
+        "note": "Rice noodles with prawns, tofu, egg, tamarind, peanuts and chives from chef Angus An's (Maenam) Thai street-food stall in River Market; reviewers single out the pad Thai as artfully executed, and it is the market counter's headline order."
+      },
+      "alsoOrder": [
+        {
+          "name": "Chicken Wings (6 pc)",
+          "price": 16
+        },
+        {
+          "name": "Daily Curry (chicken, tofu or prawns)",
+          "price": 20
+        }
+      ],
+      "budgetPick": {
+        "name": "Roti with Peanut Sauce",
+        "price": 9
+      },
+      "dietary": [
+        "vegan options (several noodle and rice dishes can be made vegan, marked on the menu)",
+        "vegetarian options (several dishes can be made vegetarian, marked on the menu; most dishes are labelled not gluten-free)"
+      ],
+      "sourceNote": "Prices from Longtail Kitchen's own menu at longtailkitchen.com, checked Dec 20, 2026; confirmed open at River Market with published hours; pad Thai highlighted in Noshwell's review of the stall",
+      "checkedDate": "2026-12-20"
     }
   ],
   "region": "Lower Mainland, BC"

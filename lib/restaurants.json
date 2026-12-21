@@ -1,6 +1,6 @@
 {
   "built": "2026-12-20",
-  "count": 48,
+  "count": 53,
   "restaurants": [
     {
       "alsoOrder": [
@@ -1931,6 +1931,171 @@
       },
       "sourceNote": "MICHELIN Guide Vancouver 2026 (one star); course price from the restaurant's official menu page (sushimasuda.com), verified Oct 2026 (up from $230–$260 in earlier years)",
       "michelinStars": 1
+    },
+    {
+      "address": "115-16120 24 Ave, Surrey, BC V3S 0B9",
+      "alsoOrder": [
+        {
+          "name": "Mantu",
+          "price": 28
+        },
+        {
+          "name": "Chicken Kebab",
+          "price": 24
+        }
+      ],
+      "budgetPick": {
+        "name": "Firni",
+        "price": 7
+      },
+      "checkedDate": "2026-12-20",
+      "city": "Surrey",
+      "cuisine": "Afghan",
+      "dietary": [
+        "gluten-free options (the lamb shank, Afghan chicken and firni are marked gluten-free on the menu)",
+        "vegetarian options (a full vegetables section, including bolani, aushak and bandejan)"
+      ],
+      "name": "Afghan Kitchen",
+      "neighbourhood": "Grandview Heights",
+      "priceBand": "$$ — mains $24–39, sharing platters $49–149, about $35–55 per person",
+      "signatureDish": {
+        "name": "Lamb Shank",
+        "note": "Slow-cooked until it yields at the touch of a fork, served over fragrant Afghan rice with spiced kachaloo potatoes; the plate regulars point to first at this family-run South Surrey room built on the owners' mother's recipes, open since 2017.",
+        "price": 39
+      },
+      "sourceNote": "Prices from the merchant-set DoorDash menu, crawled Dec 2026, cross-checked against the restaurant's own online ordering menu; lamb shank and mantu also singled out in a Dec 2026 Metro Vancouver Afghan restaurant roundup; open Wednesday to Sunday"
+    },
+    {
+      "address": "101-15350 34 Ave, Surrey, BC V3Z 0X7",
+      "alsoOrder": [
+        {
+          "name": "Hokkaido Scallops",
+          "price": 28
+        },
+        {
+          "name": "Ricotta & Herb House-Made Ravioli",
+          "price": 20
+        }
+      ],
+      "budgetPick": {
+        "name": "Lobster Bisque “Macchiato”",
+        "price": 6
+      },
+      "checkedDate": "2026-12-20",
+      "city": "Surrey",
+      "cuisine": "French (modern West Coast)",
+      "dietary": [
+        "vegetarian options (dishes marked vegetarian on the menu, including the mushroom ragout lumaconi)",
+        "gluten-free options (a number of dishes are marked gluten-free on the menu)"
+      ],
+      "name": "Tap Restaurant",
+      "neighbourhood": "Rosemary Heights",
+      "priceBand": "$$$ — first courses $6–28, mains $26–84, about $60–90 per person",
+      "signatureDish": {
+        "name": "Brome Lake Confit Duck Leg",
+        "note": "Crisp-skinned confit duck leg from Quebec's Brome Lake, served cassoulet-style with Toulouse sausage; the restaurant's own menu bills it as “the Tap classic”, and it anchors chef-owner and sommelier Alistair Veen's dining room, long regarded as South Surrey's premier place to eat.",
+        "price": 42
+      },
+      "sourceNote": "Menu and prices from taprestaurant.ca as mirrored in Dec 2026, cross-checked against two Dec 2026 roundups working from the restaurant's current menu; the restaurant is on OpenTable and reviewed as open in 2026"
+    },
+    {
+      "address": "Unit D1, 13475 Central Ave, Surrey, BC V3T 0L8",
+      "alsoOrder": [
+        {
+          "name": "Korean Fried Cauliflower",
+          "price": 16
+        },
+        {
+          "name": "Seafood Tagliatelle",
+          "price": 33
+        }
+      ],
+      "budgetPick": {
+        "name": "House Fries",
+        "price": 9.5
+      },
+      "checkedDate": "2026-12-20",
+      "city": "Surrey",
+      "cuisine": "Contemporary Canadian",
+      "dietary": [
+        "vegetarian options (dishes marked (V) throughout the menu, including the rigatoni pomodoro and vegetarian burger)",
+        "vegan options (dishes marked (VE) on the menu, including the Buddha bowl and edamame)",
+        "gluten-free options (dishes marked (GF) on the menu, including the chicken wings and poke bowls)"
+      ],
+      "name": "Dominion Bar + Kitchen",
+      "neighbourhood": "City Centre",
+      "priceBand": "$$ — appies $9.50–23, mains $22–36.50, about $30–50 per person",
+      "signatureDish": {
+        "name": "The Dominion Burger",
+        "note": "The namesake burger of the Civic Hotel's lobby restaurant in the heart of Surrey City Centre, and the single most-ordered item on its menu; the room pairs it with a long happy hour and a patio facing the plaza.",
+        "price": 24
+      },
+      "sourceNote": "Prices from the merchant-set DoorDash menu, crawled Dec 2026, cross-checked against the menus at dominionkitchen.com, the restaurant's own site; the Dominion Burger tops the menu's most-ordered list"
+    },
+    {
+      "address": "190-13450 102 Ave, Surrey, BC V3T 5X3",
+      "alsoOrder": [
+        {
+          "name": "Lamb Chops",
+          "price": 28
+        },
+        {
+          "name": "Salmon Oshi",
+          "price": 21
+        }
+      ],
+      "budgetPick": {
+        "name": "Japanese Shokupan",
+        "price": 6
+      },
+      "checkedDate": "2026-12-20",
+      "city": "Surrey",
+      "cuisine": "Canadian (modern, global influences)",
+      "dietary": [
+        "vegetarian options (dishes marked (v) throughout the menu, with a dedicated vegetarian section)",
+        "gluten-free options (a separate gluten-free menu, checked against the restaurant's site Dec 2026)"
+      ],
+      "name": "Skye Avenue Kitchen & Lounge",
+      "neighbourhood": "City Centre",
+      "priceBand": "$$ — starters $6–28, mains $26–45, steaks up to $79, about $35–60 per person",
+      "signatureDish": {
+        "name": "Lamb Shank Osso Buco",
+        "note": "A lamb shank braised osso buco-style, listed under the “Skye Signatures” heading on the menu of this upscale City Centre kitchen and whisky lounge, where the kitchen roams from sushi to steak under one roof.",
+        "price": 45
+      },
+      "sourceNote": "Prices from the merchant-set DoorDash menu, crawled Dec 2026, cross-checked against the restaurant's Yelp menu listing; happy hour and gluten-free menu details checked against skyeavenue.com in Dec 2026; restaurant confirmed open"
+    },
+    {
+      "address": "5633 176 St, Surrey, BC V3S 4C4",
+      "alsoOrder": [
+        {
+          "name": "Schnitzel Champignon",
+          "price": 33.34
+        },
+        {
+          "name": "Market Burger",
+          "price": 27.59
+        }
+      ],
+      "budgetPick": {
+        "name": "Starter Caesar Salad",
+        "price": 11.49
+      },
+      "checkedDate": "2026-12-20",
+      "city": "Surrey",
+      "cuisine": "Pub (gastropub)",
+      "dietary": [
+        "vegetarian options (including the mushroom mozza veggie burger, Mother Earth pizza and creamy mushroom penne)"
+      ],
+      "name": "Hawthorne Beer Market & Bistro",
+      "neighbourhood": "Cloverdale",
+      "priceBand": "$$ — burgers, pizzas and pastas $22–30, mains up to $33, about $25–40 per person (delivery menu prices)",
+      "signatureDish": {
+        "name": "Cajun Chicken Alfredo Linguini",
+        "note": "Blackened Cajun chicken over creamy Alfredo linguini, and the most-ordered dish at Cloverdale's original craft beer house, a from-scratch bistro pouring 15 rotating taps and more than 80 bottles on historic 176 Street.",
+        "price": 29.89
+      },
+      "sourceNote": "Prices from the merchant-set DoorDash menu, crawled Dec 2026 (delivery prices may differ from dine-in); the Cajun chicken Alfredo linguini tops the menu's most-ordered list, and the tap and bottle counts come from the restaurant's own description"
     }
   ],
   "region": "Lower Mainland, BC"

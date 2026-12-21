@@ -1,6 +1,6 @@
 {
   "built": "2026-12-20",
-  "count": 35,
+  "count": 40,
   "restaurants": [
     {
       "alsoOrder": [
@@ -1087,6 +1087,174 @@
         "price": 36
       },
       "sourceNote": "Prices from the merchant-set DoorDash and Uber Eats menus (crawled Dec 2026), which agree with each other; VanCity Guide's Insadong profile (reviewed Apr 19, 2026) for the signature-dish consensus, address and hours"
+    },
+    {
+      "address": "110-101 Schoolhouse St, Coquitlam, BC V3K 4X8",
+      "alsoOrder": [
+        {
+          "name": "Rob's Hunter Chicken",
+          "price": 29
+        },
+        {
+          "name": "Prawn Crunch Roll",
+          "price": 15.75
+        }
+      ],
+      "areaNote": "By SilverCity Coquitlam, just off Lougheed Highway",
+      "budgetPick": {
+        "name": "Key Lime Pie",
+        "price": 10
+      },
+      "checkedDate": "2026-12-20",
+      "city": "Coquitlam",
+      "cuisine": "Canadian (casual fine dining)",
+      "dietary": [
+        "vegan options (a dedicated plant-based section on the menu, including the Crispy Tofu Bowl and the Modern Bowl)",
+        "gluten-free options (a 'Gluten Smart' menu section with gluten-free versions of salads, burgers and steaks)"
+      ],
+      "name": "Cactus Club Cafe (Schoolhouse Street)",
+      "neighbourhood": "Maillardville",
+      "priceBand": "$$$ — pastas and mains $22.50–39, steaks $28.75–50, about $40–60 per person",
+      "signatureDish": {
+        "name": "Butternut Squash Ravioli + Prawns",
+        "note": "Butternut squash ravioli with prawns in a truffle butter sauce; the chain's own menu bills the ravioli as Chef Rob Feenie's signature, and the prawn-topped version is the plate regulars judge the whole chain by.",
+        "price": 28.75
+      },
+      "sourceNote": "Prices from the chain's own online ordering menu (Cactus Club menus and prices are standardised across its BC locations), cross-checked with everymenuprices.com's Dec 2026 Cactus Club price roundup; Schoolhouse Street address, hours and open status from the chain's own location page at cactusclubcafe.com, checked Dec 20, 2026"
+    },
+    {
+      "address": "1011 Mainland St, Vancouver, BC V6B 5P9",
+      "alsoOrder": [
+        {
+          "name": "Mushrooms Neptune",
+          "price": 17
+        },
+        {
+          "name": "Filet Mignon (7 oz)",
+          "price": 56
+        }
+      ],
+      "budgetPick": {
+        "name": "Keg Caesar",
+        "price": 15
+      },
+      "checkedDate": "2026-12-20",
+      "city": "Vancouver",
+      "cuisine": "Steakhouse",
+      "dietary": [
+        "vegetarian options (menu marks vegetarian appetizers and salads)",
+        "gluten-free options (menu marks gluten-free items)"
+      ],
+      "name": "The Keg Steakhouse + Bar",
+      "neighbourhood": "Yaletown",
+      "priceBand": "$$$ — prime rib $46–61, steaks $38–72, about $50–80 per person",
+      "signatureDish": {
+        "name": "Prime Rib (10 oz)",
+        "note": "Slow-roasted and carved to order with horseradish and au jus; the roast The Keg built its name on, and the order steakhouse guides and regulars point to first at this Yaletown room.",
+        "price": 46
+      },
+      "sourceNote": "Yaletown prices from Yelp's transcription of the official Yaletown menu and the merchant-set DoorDash menu for this location, both crawled Dec 2026; Yaletown runs about $1 above some other Keg locations (the same 10 oz prime rib is $45 on Toronto and Edmonton menus); address and open status from thekeg.com's Yaletown location page, checked Dec 20, 2026"
+    },
+    {
+      "address": "103 2nd St W, North Vancouver, BC V7M 2E7",
+      "alsoOrder": [
+        {
+          "name": "Blackened Chicken Fettuccine Alfredo",
+          "price": 28
+        },
+        {
+          "name": "Traditional Pub Burger",
+          "price": 25
+        }
+      ],
+      "areaNote": "The chain started on Lonsdale Avenue in 2004; this Lower Lonsdale room doubles as a Browns test kitchen",
+      "budgetPick": {
+        "name": "Key Lime Pie",
+        "price": 11
+      },
+      "checkedDate": "2026-12-20",
+      "city": "North Vancouver",
+      "cuisine": "Canadian (socialhouse pub fare)",
+      "dietary": [
+        "vegetarian options (a vegetarian section on the menu, including the #28 Tofu Dragon Bowl)",
+        "gluten-free options (selected items marked gluten friendly on the chain's menus)"
+      ],
+      "name": "Browns Socialhouse",
+      "neighbourhood": "Lower Lonsdale",
+      "priceBand": "$$ — bowls and burgers $23.50–29, mains $23–37.50, about $25–45 per person",
+      "signatureDish": {
+        "name": "#28 Dragon Bowl",
+        "note": "Teriyaki chicken or crispy tofu over coconut rice with wok-fired vegetables and spicy yogurt; the bowl sits in the menu's Browns Favourites group and is the dish this North Shore-born chain is best known for.",
+        "price": 25
+      },
+      "sourceNote": "BC prices from Browns' own website menu (as transcribed for its Vernon, BC location), cross-checked with BC SkipTheDishes listings, which agree; chain menus are standardised, though Alberta and Ontario delivery listings price the Dragon Bowl higher, at $27.25–27.50; Lower Lonsdale address and open status from the location's OpenTable listing, checked Dec 20, 2026"
+    },
+    {
+      "address": "4525 Lougheed Hwy, Burnaby, BC V5C 3Z6",
+      "alsoOrder": [
+        {
+          "name": "Cajun Chicken Cheddar Sandwich",
+          "price": 23.75
+        },
+        {
+          "name": "Santa Fe Chicken Salad",
+          "price": 26.75
+        }
+      ],
+      "budgetPick": {
+        "name": "Fettuccine Alfredo",
+        "price": 18.75
+      },
+      "checkedDate": "2026-12-20",
+      "city": "Burnaby",
+      "cuisine": "Canadian (premium casual)",
+      "dietary": [
+        "vegan options (a plant-based section on the menu, including Vegan Hunan Kung Pao and a vegan Korean tofu bibimbap)",
+        "gluten-free options (a 'Gluten Aware' section with gluten-aware versions of sandwiches, pizzas and burgers)"
+      ],
+      "name": "Earls Kitchen + Bar",
+      "neighbourhood": "Brentwood",
+      "priceBand": "$$ — handhelds $22.75–26.75, mains $20.75–52.75, about $30–50 per person",
+      "signatureDish": {
+        "name": "Cajun Blackened Chicken",
+        "note": "Cajun-spiced blackened chicken, the dish chain menu roundups call the one that built Earls; it is also the top-ordered main on this Brentwood location's own menu.",
+        "price": 33.75
+      },
+      "sourceNote": "Prices from the merchant-set DoorDash menu for the Brentwood location, fetched Dec 20, 2026; the Cajun Blackened Chicken price ($33.75) matches earls.ca's BC dine-in menu, so delivery and dine-in pricing agree for this location; address and open status from the location's active menu listing, checked Dec 20, 2026"
+    },
+    {
+      "address": "1476 Kingsway, Vancouver, BC V5N 2R5",
+      "alsoOrder": [
+        {
+          "name": "Dippin' Chicken",
+          "price": 19.75
+        },
+        {
+          "name": "The Clubhouse",
+          "price": 22.5
+        }
+      ],
+      "budgetPick": {
+        "name": "Milkshake",
+        "price": 9
+      },
+      "checkedDate": "2026-12-20",
+      "city": "Vancouver",
+      "cuisine": "Canadian (diner and burgers)",
+      "dietary": [
+        "vegetarian options (menu marks vegetarian items, including veggie and Impossible burgers)",
+        "vegan options (menu marks vegan items)",
+        "gluten-free options (menu marks gluten-friendly items; gluten-free bun available, +$2)"
+      ],
+      "name": "White Spot",
+      "neighbourhood": "Kensington-Cedar Cottage",
+      "priceBand": "$ — burgers $18.25–23.50, most mains $20–28, about $20–35 per person",
+      "signatureDish": {
+        "name": "The Legendary Burger",
+        "note": "Fresh Canadian beef with White Spot's signature Triple 'O' sauce and a pickle, served with fries and coleslaw; the burger that made this BC-born chain famous and still the order guides and regulars name first.",
+        "price": 18.25
+      },
+      "sourceNote": "Prices from White Spot's official online menu at whitespot.ca (per-location dine-in menus are standardised; verified on the official North Vancouver menu page and cross-checked against other BC locations' official pages); delivery prices at the Kingsway location run higher; Kingsway location confirmed open via its active merchant delivery menu, checked Dec 20, 2026"
     }
   ],
   "region": "Lower Mainland, BC"

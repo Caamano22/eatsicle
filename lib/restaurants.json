@@ -1,6 +1,6 @@
 {
   "built": "2026-12-20",
-  "count": 53,
+  "count": 54,
   "restaurants": [
     {
       "alsoOrder": [
@@ -2096,6 +2096,40 @@
         "price": 29.89
       },
       "sourceNote": "Prices from the merchant-set DoorDash menu, crawled Dec 2026 (delivery prices may differ from dine-in); the Cajun chicken Alfredo linguini tops the menu's most-ordered list, and the tap and bottle counts come from the restaurant's own description"
+    },
+    {
+      "address": "8295 Scott Rd, Delta, BC V4C 6R1",
+      "alsoOrder": [
+        {
+          "name": "Tandoori Chicken (6 Pc)",
+          "price": 25
+        },
+        {
+          "name": "Shahi Paneer",
+          "price": 21
+        }
+      ],
+      "budgetPick": {
+        "name": "Channa Bhattura",
+        "price": 18
+      },
+      "checkedDate": "2026-12-20",
+      "city": "Delta",
+      "cuisine": "Indian",
+      "dietary": [
+        "vegetarian options (a long vegetarian menu, including shahi paneer, dal makhni and aloo gobi)",
+        "vegan options (listed among the restaurant's special diets on TripAdvisor)",
+        "gluten-free options (listed among the restaurant's special diets on TripAdvisor)"
+      ],
+      "name": "Tasty Indian Bistro",
+      "neighbourhood": "Scott Road",
+      "priceBand": "$$ — most curries, tandoori dishes and biryanis $18–26, about $25–40 per person",
+      "signatureDish": {
+        "name": "Butter Chicken",
+        "note": "Tandoori chicken folded into a creamy tomato and fenugreek sauce; the dish this Scott Road dining room is famous for across the Lower Mainland, ordered by the tableful and popular enough that the kitchen sells jars of the butter sauce to take home.",
+        "price": 22
+      },
+      "sourceNote": "Prices from the merchant-set DoorDash menu for the Scott Road location, crawled Dec 2026 (delivery prices may differ from dine-in); butter chicken is the menu's most-ordered feature dish and the restaurant is confirmed open, serving daily until 1 a.m. The Scott Road building sits just on the Delta side of the Surrey border, anchoring the Surrey Scott Road corridor."
     }
   ],
   "region": "Lower Mainland, BC"

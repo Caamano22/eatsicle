@@ -1,6 +1,6 @@
 {
   "built": "2026-12-20",
-  "count": 40,
+  "count": 48,
   "restaurants": [
     {
       "alsoOrder": [
@@ -1255,6 +1255,187 @@
         "price": 18.25
       },
       "sourceNote": "Prices from White Spot's official online menu at whitespot.ca (per-location dine-in menus are standardised; verified on the official North Vancouver menu page and cross-checked against other BC locations' official pages); delivery prices at the Kingsway location run higher; Kingsway location confirmed open via its active merchant delivery menu, checked Dec 20, 2026"
+    },
+    {
+      "address": "2702 Main St, Vancouver, BC V5T 3E8",
+      "alsoOrder": [],
+      "budgetPick": null,
+      "checkedDate": "2026-12-20",
+      "city": "Vancouver",
+      "cuisine": "Contemporary Canadian (seasonal, Pacific Northwest)",
+      "dietary": [],
+      "name": "Burdock & Co",
+      "neighbourhood": "Mount Pleasant",
+      "priceBand": "$$$$ — seven-course Moon Menu tasting $175 per person",
+      "signatureDish": {
+        "name": "Moon Menu Tasting (seven courses)",
+        "note": "Chef Andrea Carlson's hyper-seasonal tasting menu, renamed and rebuilt around a local botanical theme at every full moon; the format that has held the room's star since the Vancouver guide launched",
+        "price": 175
+      },
+      "sourceNote": "MICHELIN Guide Vancouver 2026 (one star) and the restaurant's own site/OpenTable listing for the $175 Moon Menu price, checked Dec 2026; the bar also takes walk-ins for individual courses and snacks"
+    },
+    {
+      "address": "2808 Cambie St, Vancouver, BC V5Z 2V5",
+      "alsoOrder": [
+        {
+          "name": "Crispy Garlic Chicken",
+          "price": 45
+        },
+        {
+          "name": "Fruity Sweet & Sour Pork",
+          "price": 38
+        }
+      ],
+      "budgetPick": {
+        "name": "QuanJuDe Duck Soup",
+        "price": 16
+      },
+      "checkedDate": "2026-12-20",
+      "city": "Vancouver",
+      "cuisine": "Chinese (Beijing, Peking duck)",
+      "dietary": [],
+      "name": "iDen & QuanJuDe Beijing Duck House",
+      "neighbourhood": "Cambie Village",
+      "priceBand": "$$$$ — signature Beijing duck $128; tasting menus $198 lunch / $298 dinner per person",
+      "signatureDish": {
+        "name": "QuanJuDe Signature Beijing Duck",
+        "note": "Hanging-oven roast duck from the Quanjude house founded in Beijing in 1864, carved tableside with crepes, scallion and sweet bean paste; the crispy skin is served first, dipped in sugar. Canada's only Michelin-starred Chinese restaurant",
+        "price": 128
+      },
+      "sourceNote": "MICHELIN Guide Vancouver 2026 (one star); duck and dish prices from recent diner-reported menu prices (TripAdvisor review and menu roundups, 2026); tasting menu prices from the restaurant's own website via Oct 2026 menu compilations"
+    },
+    {
+      "address": "4376 Fraser St, Vancouver, BC V5V 4G3",
+      "alsoOrder": [
+        {
+          "name": "Nigiri Omakase at a Table",
+          "price": 245
+        }
+      ],
+      "budgetPick": null,
+      "checkedDate": "2026-12-20",
+      "city": "Vancouver",
+      "cuisine": "Japanese (Edomae sushi omakase)",
+      "dietary": [],
+      "name": "Masayoshi",
+      "neighbourhood": "Fraserhood",
+      "priceBand": "$$$$ — nigiri omakase $260 per person at the sushi bar, $245 at a table",
+      "signatureDish": {
+        "name": "Nigiri Omakase (sushi bar)",
+        "note": "Chef Masayoshi Baba's roughly 20-course Edomae omakase built on British Columbia fish, moving from seasonal appetisers to nigiri; no à la carte menu. Named North America's Best Japanese Restaurant at the 2026 World Culinary Awards",
+        "price": 260
+      },
+      "sourceNote": "MICHELIN Guide Vancouver 2026 (one star); omakase prices from the restaurant's own website and its OpenTable experiences listing, checked Oct–Nov 2026"
+    },
+    {
+      "address": "1038 Mainland St, Vancouver, BC V6B 2T4",
+      "alsoOrder": [
+        {
+          "name": "Omakase Lunch (weekends)",
+          "price": 180
+        }
+      ],
+      "budgetPick": {
+        "name": "Omakase Lunch (weekends)",
+        "price": 180
+      },
+      "checkedDate": "2026-12-20",
+      "city": "Vancouver",
+      "cuisine": "Japanese (omakase)",
+      "dietary": [],
+      "name": "Okeya Kyujiro",
+      "neighbourhood": "Yaletown",
+      "priceBand": "$$$$ — omakase dinner $335 per person; weekend lunch $180",
+      "signatureDish": {
+        "name": "Omakase Dinner (about 25 courses)",
+        "note": "A theatrical omakase built around seasonal ingredients flown in from Japan, choreographed like a performance and closing with a tea ceremony; dinner runs two seatings a night",
+        "price": 335
+      },
+      "sourceNote": "MICHELIN Guide Vancouver 2026 (one star); dinner and lunch prices from the restaurant's own website and OpenTable listing, checked Oct 2026 (dinner rises to $340 in Jan 2027)"
+    },
+    {
+      "address": "269 Powell St, Vancouver, BC V6A 1G3",
+      "alsoOrder": [
+        {
+          "name": "Oreilles de Crisse (fried pork rinds with maple and Montreal spices)",
+          "price": 14
+        },
+        {
+          "name": "Savoury Éclair with Duck Liver Mousse",
+          "price": 24
+        }
+      ],
+      "budgetPick": {
+        "name": "Oreilles de Crisse (fried pork rinds with maple and Montreal spices)",
+        "price": 14
+      },
+      "checkedDate": "2026-12-20",
+      "city": "Vancouver",
+      "cuisine": "Québécois (French-Québécois)",
+      "dietary": [],
+      "name": "St. Lawrence",
+      "neighbourhood": "Railtown",
+      "priceBand": "$$$$ — four-course table d'hôte $118 per person; opening snacks $14–$24",
+      "signatureDish": {
+        "name": "Table d'Hôte (four courses)",
+        "note": "Chef Jean-Christophe Poirier's weekly-changing four-course menu of the Québécois cooking he grew up with — think pâté en croûte, duck ballotine and tarte Tatin — and the best-value starred dinner in Vancouver",
+        "price": 118
+      },
+      "sourceNote": "MICHELIN Guide Vancouver 2026 (one star); table d'hôte and snack prices from the restaurant's autumn 2026 menu as reported by local guides, checked Dec 2026"
+    },
+    {
+      "address": "363 E Broadway, Vancouver, BC V5T 1W5",
+      "alsoOrder": [],
+      "budgetPick": null,
+      "checkedDate": "2026-12-20",
+      "city": "Vancouver",
+      "cuisine": "Japanese (yakitori omakase)",
+      "dietary": [],
+      "name": "Sumibiyaki Arashi",
+      "neighbourhood": "Mount Pleasant",
+      "priceBand": "$$$$ — yakitori omakase $195 per person",
+      "signatureDish": {
+        "name": "Sumibiyaki Arashi Omakase",
+        "note": "A 16-course omakase built on yakitori grilled over Kishu binchotan charcoal at chef Pete Ho's 14-seat counter, weaving in chawanmushi, chicken paitan broth and a soboro don finish; named Canada's Best New Restaurant by Canada's 100 Best",
+        "price": 195
+      },
+      "sourceNote": "MICHELIN Guide Vancouver 2026 (one star); omakase price from the restaurant's own website/OpenTable listing, checked Oct–Dec 2026 (up from $175 earlier in 2026)"
+    },
+    {
+      "address": "795 Jervis St, Vancouver, BC V6E 2B1",
+      "alsoOrder": [],
+      "budgetPick": null,
+      "checkedDate": "2026-12-20",
+      "city": "Vancouver",
+      "cuisine": "Japanese (Edomae sushi omakase)",
+      "dietary": [],
+      "name": "Sushi Hyun",
+      "neighbourhood": "West End",
+      "priceBand": "$$$$ — dinner omakase $300 per person",
+      "signatureDish": {
+        "name": "Dinner Omakase",
+        "note": "Chef Juhyun Lee's 15-course Edomae omakase at a six-seat counter, with a nod to his Korean roots in a fried karei flounder rice dish; Lee won the MICHELIN Young Chef Award in 2025 and Gold for Best Omakase at the 2026 Vancouver Magazine awards",
+        "price": 300
+      },
+      "sourceNote": "MICHELIN Guide Vancouver 2026 (one star); omakase price from the restaurant's own website/Tock listing, checked Oct 2026"
+    },
+    {
+      "address": "1066 W Hastings St, Vancouver, BC V6E 3X2",
+      "alsoOrder": [],
+      "budgetPick": null,
+      "checkedDate": "2026-12-20",
+      "city": "Vancouver",
+      "cuisine": "Japanese (Edomae sushi omakase)",
+      "dietary": [],
+      "name": "Sushi Masuda",
+      "neighbourhood": "Downtown",
+      "priceBand": "$$$$ — omakase course $320 per person",
+      "signatureDish": {
+        "name": "Omakase Course",
+        "note": "One fixed course at chef Yoji Masuda's six-seat counter hidden inside Oceanic Plaza: four to five appetisers, ten to twelve pieces of nigiri on sugar-free aged red-vinegar rice, and a closing soup. Masuda won the MICHELIN Young Chef Award in 2024",
+        "price": 320
+      },
+      "sourceNote": "MICHELIN Guide Vancouver 2026 (one star); course price from the restaurant's official menu page (sushimasuda.com), verified Oct 2026 (up from $230–$260 in earlier years)"
     }
   ],
   "region": "Lower Mainland, BC"

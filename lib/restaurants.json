@@ -1,6 +1,6 @@
 {
   "built": "2026-12-20",
-  "count": 57,
+  "count": 61,
   "restaurants": [
     {
       "alsoOrder": [
@@ -2271,6 +2271,137 @@
       ],
       "sourceNote": "Prices from Longtail Kitchen's own menu at longtailkitchen.com, checked Dec 20, 2026; confirmed open at River Market with published hours; pad Thai highlighted in Noshwell's review of the stall",
       "checkedDate": "2026-12-20"
+    },
+    {
+      "address": "15023 Marine Dr, White Rock, BC V4B 1C3",
+      "alsoOrder": [
+        {
+          "name": "Uli's Paella",
+          "price": 42
+        },
+        {
+          "name": "Chorizo and Clam Vongole",
+          "price": 33
+        }
+      ],
+      "budgetPick": {
+        "name": "House Greens",
+        "price": 10
+      },
+      "checkedDate": "2026-12-20",
+      "city": "White Rock",
+      "cuisine": "West Coast Bistro",
+      "dietary": [
+        "vegetarian options (menu marks vegetarian dishes; the paella can be made vegetarian)",
+        "gluten-free options (many dishes marked gluten-free or gluten-free on request; gluten-free buns available)",
+        "vegan options (vegan burger on the menu)"
+      ],
+      "name": "Uli's Restaurant",
+      "neighbourhood": "West Beach",
+      "priceBand": "$$ — most mains $27–42, about $35–55 per person",
+      "signatureDish": {
+        "name": "Vienna Schnitzel",
+        "note": "A fixture on the White Rock strip since 1986, founded by German-born chef Uli Blume; the schnitzel section is the through-line of the menu, and the classic Vienna — lemon, Maldon salt, braised red cabbage, your pick of spätzle or mashed potatoes — is the one local guides single out.",
+        "price": 27
+      },
+      "sourceNote": "Prices from the restaurant's own published menu (mirrored by Menu Radar, checked Oct 17, 2026, and momochi, cross-checked Dec 2026); schnitzel reputation per Vancouver Mix's Metro Vancouver German and Austrian food roundup and the restaurant's OpenTable listing"
+    },
+    {
+      "address": "5-15782 Marine Dr, White Rock, BC V4B 1E6",
+      "alsoOrder": [
+        {
+          "name": "Seafood Hot Pot",
+          "price": 28.99
+        },
+        {
+          "name": "Lobster Ravioli",
+          "price": 29.49
+        }
+      ],
+      "budgetPick": {
+        "name": "Cup of Crab Bisque",
+        "price": 8.99
+      },
+      "checkedDate": "2026-12-20",
+      "city": "White Rock",
+      "cuisine": "Pacific Northwest",
+      "dietary": [
+        "gluten-free options (gluten-free choices noted by regulars and local menu roundups)"
+      ],
+      "name": "Washington Avenue Grill",
+      "neighbourhood": "East Beach",
+      "priceBand": "$$ — most mains $27–41, about $30–50 per person",
+      "signatureDish": {
+        "name": "Pecan Crusted Steelhead",
+        "note": "The dish regulars at 'the WAG' name first: steelhead in a pecan crust with arugula pesto béarnaise, served in the upstairs dining room overlooking Semiahmoo Bay at the east end of the Marine Drive strip.",
+        "price": 30.99
+      },
+      "sourceNote": "Signature price from the restaurant's own menu (via TodaysTab's venue menu listing, checked Dec 2026); remaining prices from the merchant-set DoorDash menu, crawled Dec 2026, so delivery prices may differ slightly in-house. Reputation per OpenTable's summary of 5,300+ diner reviews naming the pecan crusted steelhead and seafood hot pot as favourites"
+    },
+    {
+      "address": "15171 Russell Ave, White Rock, BC V4B 2P4",
+      "alsoOrder": [
+        {
+          "name": "OG Spoon Burger",
+          "price": 23.95
+        },
+        {
+          "name": "Ribeye Hash",
+          "price": 24.95
+        }
+      ],
+      "budgetPick": {
+        "name": "Spoon Donut Holes",
+        "price": 6.95
+      },
+      "checkedDate": "2026-12-20",
+      "city": "White Rock",
+      "cuisine": "Brunch",
+      "dietary": [
+        "vegetarian options (dedicated vegetarian dishes, including the Forager benny and the Vegetarian Hash)",
+        "vegan options (a full plant-based section on the menu, including the Harvest Burger and the Smoothie Bowl)"
+      ],
+      "name": "The Wooden Spoon Co.",
+      "neighbourhood": "Uptown",
+      "priceBand": "$$ — brunch plates $19.95–24.95, about $20–30 per person",
+      "signatureDish": {
+        "name": "The Sweet & Salty",
+        "note": "Thick-cut brioche with an aged cheddar crust, double-smoked bacon, two poached eggs, hollandaise and maple syrup — the plate reviewers name again and again at uptown White Rock's line-up-out-the-door brunch room.",
+        "price": 21.95
+      },
+      "sourceNote": "Prices from the restaurant's own brunch menu at woodenspoon.co, crawled Dec 2026; reputation per TripAdvisor reviews and the restaurant's own menu, which leads with the bennys and the Sweet & Salty"
+    },
+    {
+      "address": "15180 Buena Vista Ave, White Rock, BC V4B 1Y2",
+      "alsoOrder": [
+        {
+          "name": "House Special Noodle Soup",
+          "price": 16.45
+        },
+        {
+          "name": "Salt and Pepper Wings",
+          "price": 16.45
+        }
+      ],
+      "budgetPick": {
+        "name": "Salad Rolls (Prawns or Chicken)",
+        "price": 8.75
+      },
+      "checkedDate": "2026-12-20",
+      "city": "White Rock",
+      "cuisine": "Vietnamese",
+      "dietary": [
+        "vegetarian options (veggie rolls and salt and pepper tofu on the menu)"
+      ],
+      "name": "Five Corners Vietnamese Restaurant",
+      "neighbourhood": "Five Corners",
+      "priceBand": "$ — most dishes $8–20, about $15–25 per person",
+      "signatureDish": {
+        "name": "House Special Peanut Sate Beef Noodle Soup",
+        "note": "The spicy peanut saté pho is the bowl tagged #1 most liked on the restaurant's own ordering menu — a richer, hotter take on the house broth, simmered 10 to 12 hours, at this family-run room on the Five Corners junction.",
+        "price": 17.55
+      },
+      "sourceNote": "Prices from the merchant-set DoorDash menu and the restaurant's order.online menu (both state prices are set by the merchant), crawled Dec 2026, so delivery prices may differ slightly in-house; reputation per local reviews calling its pho the best in White Rock"
     }
   ],
   "region": "Lower Mainland, BC"

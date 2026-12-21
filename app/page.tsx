@@ -31,8 +31,8 @@ export default function HomePage() {
           one dish guides and reviewers name again and again at each
           restaurant — with the price, what else to order, and a budget pick,
           checked against published menus. Now covering Vancouver, Burnaby,
-          Richmond, Surrey, Delta, New Westminster, the Tri-Cities, the
-          North Shore, Langley and Maple Ridge.
+          Richmond, Surrey, Delta, New Westminster, White Rock, the
+          Tri-Cities, the North Shore, Langley and Maple Ridge.
         </p>
       </section>
 

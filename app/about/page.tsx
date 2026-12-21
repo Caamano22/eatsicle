@@ -64,8 +64,8 @@ export default function AboutPage() {
         <p>
           Eatsicle started in Vancouver, BC and now covers the Lower
           Mainland — Surrey, Burnaby, Richmond, Delta, New Westminster,
-          Coquitlam, Port Coquitlam, Port Moody, Langley, Maple Ridge, North
-          Vancouver and West Vancouver. Each city gets done properly before the guide moves on.
+          White Rock, Coquitlam, Port Coquitlam, Port Moody, Langley, Maple
+          Ridge, North Vancouver and West Vancouver. Each city gets done properly before the guide moves on.
           More restaurants are added in batches, each one checked the same
           way.
         </p>

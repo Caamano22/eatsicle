@@ -9,6 +9,13 @@ export interface SignatureDish extends Dish {
   note: string;
 }
 
+export interface ChainLocation {
+  name: string;
+  city: string;
+  neighbourhood: string;
+  address: string;
+}
+
 export interface Restaurant {
   name: string;
   city: string;
@@ -23,6 +30,10 @@ export interface Restaurant {
   dietary: string[];
   sourceNote: string;
   checkedDate: string;
+  /** MICHELIN Guide star count (2026 Guide), when the restaurant holds stars. */
+  michelinStars?: number;
+  /** For chains: every Lower Mainland location, including the primary one. */
+  locations?: ChainLocation[];
 }
 
 export interface DietaryFlags {

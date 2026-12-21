@@ -31,6 +31,8 @@ function matchesSearch(r: Restaurant, q: string): boolean {
     r.signatureDish.name,
     ...r.alsoOrder.map((d) => d.name),
     ...(r.budgetPick ? [r.budgetPick.name] : []),
+    ...(r.michelinStars ? ["michelin", "star", "starred"] : []),
+    ...(r.locations ? r.locations.map((l) => `${l.name} ${l.city}`) : []),
   ]
     .join(" ")
     .toLowerCase();
@@ -75,7 +77,19 @@ function RestaurantCard({ r }: { r: Restaurant }) {
       <p className="mt-1 text-sm text-muted">
         {r.city} · {r.neighbourhood} · {r.cuisine}
       </p>
+      {r.locations && r.locations.length > 1 && (
+        <p className="mt-0.5 text-xs font-semibold text-accent-dark">
+          {r.locations.length} locations across the Lower Mainland
+        </p>
+      )}
       <p className="mt-1 text-xs text-muted">{r.priceBand}</p>
+      {r.michelinStars && (
+        <p className="mt-2">
+          <span className="rounded-full bg-accent-soft px-2 py-0.5 text-xs font-semibold text-accent-dark">
+            {"★".repeat(r.michelinStars)} Michelin
+          </span>
+        </p>
+      )}
 
       <div className="mt-4 border-t border-line pt-3">
         <p className="text-xs font-bold uppercase tracking-wide text-accent-dark">
@@ -127,6 +141,7 @@ export function Explorer({
   const [cuisine, setCuisine] = useState("");
   const [tiers, setTiers] = useState<Set<number>>(new Set());
   const [dietary, setDietary] = useState<Set<DietaryKey>>(new Set());
+  const [michelinOnly, setMichelinOnly] = useState(false);
 
   const toggle = <T,>(set: Set<T>, value: T, apply: (s: Set<T>) => void) => {
     const next = new Set(set);
@@ -139,8 +154,14 @@ export function Explorer({
     () =>
       restaurants.filter((r) => {
         if (query && !matchesSearch(r, query)) return false;
-        if (city && r.city !== city) return false;
-        if (neighbourhood && r.neighbourhood !== neighbourhood) return false;
+        if (city && r.city !== city && !r.locations?.some((l) => l.city === city)) return false;
+        if (
+          neighbourhood &&
+          r.neighbourhood !== neighbourhood &&
+          !r.locations?.some((l) => l.neighbourhood === neighbourhood)
+        )
+          return false;
+        if (michelinOnly && !r.michelinStars) return false;
         if (cuisine && r.cuisine !== cuisine) return false;
         if (tiers.size > 0 && !tiers.has(priceTier(r))) return false;
         if (dietary.size > 0) {
@@ -151,11 +172,17 @@ export function Explorer({
         }
         return true;
       }),
-    [restaurants, query, city, neighbourhood, cuisine, tiers, dietary],
+    [restaurants, query, city, neighbourhood, cuisine, tiers, dietary, michelinOnly],
   );
 
   const hasFilters =
-    query || city || neighbourhood || cuisine || tiers.size > 0 || dietary.size > 0;
+    query ||
+    city ||
+    neighbourhood ||
+    cuisine ||
+    tiers.size > 0 ||
+    dietary.size > 0 ||
+    michelinOnly;
 
   const chipBase =
     "rounded-full border px-3 py-1.5 text-sm font-semibold transition";
@@ -205,12 +232,24 @@ export function Explorer({
               {(city
                 ? [
                     ...new Set(
-                      restaurants
-                        .filter((r) => r.city === city)
-                        .map((r) => r.neighbourhood),
+                      restaurants.flatMap((r) => {
+                        const hoods: string[] = [];
+                        if (r.city === city) hoods.push(r.neighbourhood);
+                        for (const l of r.locations ?? []) {
+                          if (l.city === city) hoods.push(l.neighbourhood);
+                        }
+                        return hoods;
+                      }),
                     ),
                   ].sort()
-                : neighbourhoods
+                : [
+                    ...new Set([
+                      ...neighbourhoods,
+                      ...restaurants.flatMap((r) =>
+                        (r.locations ?? []).map((l) => l.neighbourhood),
+                      ),
+                    ]),
+                  ].sort()
               ).map((n) => (
                 <option key={n} value={n}>
                   {n}
@@ -264,6 +303,17 @@ export function Explorer({
               {o.label}
             </button>
           ))}
+          <span className="ml-2 text-xs font-bold uppercase tracking-wide text-muted">
+            Guide
+          </span>
+          <button
+            type="button"
+            onClick={() => setMichelinOnly(!michelinOnly)}
+            className={`${chipBase} ${michelinOnly ? chipOn : chipOff}`}
+            aria-pressed={michelinOnly}
+          >
+            ★ Michelin-starred
+          </button>
           {hasFilters && (
             <button
               type="button"
@@ -274,6 +324,7 @@ export function Explorer({
                 setCuisine("");
                 setTiers(new Set());
                 setDietary(new Set());
+                setMichelinOnly(false);
               }}
               className="ml-auto text-sm font-semibold text-accent-dark underline underline-offset-2"
             >

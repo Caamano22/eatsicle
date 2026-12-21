@@ -616,7 +616,8 @@
         "note": "The opening snack selection Good Life Vancouver explicitly calls the restaurant's signature, served on the tasting menu",
         "price": null
       },
-      "sourceNote": "Michelin Guide (one star) and Good Life Vancouver's Harvest menu review, Nov 2026; tasting price via the restaurant's OpenTable experiences listing, Oct 2026; à la carte prices from a Nov 2026 diner review"
+      "sourceNote": "Michelin Guide (one star) and Good Life Vancouver's Harvest menu review, Nov 2026; tasting price via the restaurant's OpenTable experiences listing, Oct 2026; à la carte prices from a Nov 2026 diner review",
+      "michelinStars": 1
     },
     {
       "alsoOrder": [
@@ -645,7 +646,8 @@
         "note": "Dungeness crab, prawns and squid in Calabrian chili butter; called the signature dish and a classic that has survived every menu since opening",
         "price": 52
       },
-      "sourceNote": "Official menu (kissatanto.com) via menusca.com, prices verified Oct 23, 2026; Michelin Guide (one star) and YumYak profile checked Nov 24, 2026"
+      "sourceNote": "Official menu (kissatanto.com) via menusca.com, prices verified Oct 23, 2026; Michelin Guide (one star) and YumYak profile checked Nov 24, 2026",
+      "michelinStars": 1
     },
     {
       "alsoOrder": [
@@ -667,7 +669,8 @@
         "note": "Torched, torn loaf brushed with confit garlic oil; Canada's 100 Best calls it a customer favourite from day one and a longer-running signature",
         "price": null
       },
-      "sourceNote": "Michelin Guide (two stars, 2026) and Canada's 100 Best via YumYak profile checked Nov 24, 2026; tasting menu price from the official site, Nov 11, 2026"
+      "sourceNote": "Michelin Guide (two stars, 2026) and Canada's 100 Best via YumYak profile checked Nov 24, 2026; tasting menu price from the official site, Nov 11, 2026",
+      "michelinStars": 2
     },
     {
       "alsoOrder": [
@@ -1120,7 +1123,105 @@
         "note": "Butternut squash ravioli with prawns in a truffle butter sauce; the chain's own menu bills the ravioli as Chef Rob Feenie's signature, and the prawn-topped version is the plate regulars judge the whole chain by.",
         "price": 28.75
       },
-      "sourceNote": "Prices from the chain's own online ordering menu (Cactus Club menus and prices are standardised across its BC locations), cross-checked with everymenuprices.com's Dec 2026 Cactus Club price roundup; Schoolhouse Street address, hours and open status from the chain's own location page at cactusclubcafe.com, checked Dec 20, 2026"
+      "sourceNote": "Prices from the chain's own online ordering menu (Cactus Club menus and prices are standardised across its BC locations), cross-checked with everymenuprices.com's Dec 2026 Cactus Club price roundup; Schoolhouse Street address, hours and open status from the chain's own location page at cactusclubcafe.com, checked Dec 20, 2026",
+      "locations": [
+        {
+          "address": "7320 Market Crossing",
+          "city": "Burnaby",
+          "name": "Cactus Club Cafe — Byrne Road",
+          "neighbourhood": "Big Bend (Market Crossing)"
+        },
+        {
+          "address": "4219 B Lougheed Highway",
+          "city": "Burnaby",
+          "name": "Cactus Club Cafe — North Burnaby",
+          "neighbourhood": "Brentwood"
+        },
+        {
+          "address": "6090 Silver Drive",
+          "city": "Burnaby",
+          "name": "Cactus Club Cafe — Station Square",
+          "neighbourhood": "Metrotown"
+        },
+        {
+          "address": "4000 – 2929 Barnet Highway",
+          "city": "Coquitlam",
+          "name": "Cactus Club Cafe — Coquitlam Centre",
+          "neighbourhood": "Coquitlam Town Centre"
+        },
+        {
+          "address": "110 – 101 Schoolhouse Street",
+          "city": "Coquitlam",
+          "name": "Cactus Club Cafe — Schoolhouse Street",
+          "neighbourhood": "Maillardville"
+        },
+        {
+          "address": "101 – 6070 200th Street",
+          "city": "Langley",
+          "name": "Cactus Club Cafe — 200th Street",
+          "neighbourhood": "Willowbrook"
+        },
+        {
+          "address": "1598 Pemberton Avenue",
+          "city": "North Vancouver",
+          "name": "Cactus Club Cafe — Pemberton Ave",
+          "neighbourhood": "Pemberton Heights"
+        },
+        {
+          "address": "1666 – 6551 No 3 Rd",
+          "city": "Richmond",
+          "name": "Cactus Club Cafe — Richmond Centre",
+          "neighbourhood": "Brighouse"
+        },
+        {
+          "address": "15079 32nd Avenue",
+          "city": "Surrey",
+          "name": "Cactus Club Cafe — Southpoint Mall",
+          "neighbourhood": "South Surrey"
+        },
+        {
+          "address": "588 Burrard Street",
+          "city": "Vancouver",
+          "name": "Cactus Club Cafe — Bentall 5",
+          "neighbourhood": "Downtown"
+        },
+        {
+          "address": "575 West Broadway",
+          "city": "Vancouver",
+          "name": "Cactus Club Cafe — Broadway + Ash",
+          "neighbourhood": "Fairview"
+        },
+        {
+          "address": "1530 West Broadway",
+          "city": "Vancouver",
+          "name": "Cactus Club Cafe — Broadway + Granville St",
+          "neighbourhood": "South Granville"
+        },
+        {
+          "address": "1085 Canada Place",
+          "city": "Vancouver",
+          "name": "Cactus Club Cafe — Coal Harbour",
+          "neighbourhood": "Coal Harbour"
+        },
+        {
+          "address": "1790 Beach Avenue",
+          "city": "Vancouver",
+          "name": "Cactus Club Cafe — English Bay",
+          "neighbourhood": "West End"
+        },
+        {
+          "address": "357 Davie Street",
+          "city": "Vancouver",
+          "name": "Cactus Club Cafe — Yaletown",
+          "neighbourhood": "Yaletown"
+        },
+        {
+          "address": "855 Main Street",
+          "city": "West Vancouver",
+          "name": "Cactus Club Cafe — Park Royal Mall",
+          "neighbourhood": "Park Royal"
+        }
+      ]
     },
     {
       "address": "1011 Mainland St, Vancouver, BC V6B 5P9",
@@ -1153,7 +1254,87 @@
         "note": "Slow-roasted and carved to order with horseradish and au jus; the roast The Keg built its name on, and the order steakhouse guides and regulars point to first at this Yaletown room.",
         "price": 46
       },
-      "sourceNote": "Yaletown prices from Yelp's transcription of the official Yaletown menu and the merchant-set DoorDash menu for this location, both crawled Dec 2026; Yaletown runs about $1 above some other Keg locations (the same 10 oz prime rib is $45 on Toronto and Edmonton menus); address and open status from thekeg.com's Yaletown location page, checked Dec 20, 2026"
+      "sourceNote": "Yaletown prices from Yelp's transcription of the official Yaletown menu and the merchant-set DoorDash menu for this location, both crawled Dec 2026; Yaletown runs about $1 above some other Keg locations (the same 10 oz prime rib is $45 on Toronto and Edmonton menus); address and open status from thekeg.com's Yaletown location page, checked Dec 20, 2026",
+      "locations": [
+        {
+          "address": "4510 Still Creek Avenue",
+          "city": "Burnaby",
+          "name": "The Keg Steakhouse + Bar — Burnaby",
+          "neighbourhood": "Brentwood (Still Creek)"
+        },
+        {
+          "address": "2991 Lougheed Highway, Unit 130",
+          "city": "Coquitlam",
+          "name": "The Keg Steakhouse + Bar — Coquitlam",
+          "neighbourhood": "Coquitlam Town Centre"
+        },
+        {
+          "address": "9020 202nd Street",
+          "city": "Langley",
+          "name": "The Keg Steakhouse + Bar — Langley",
+          "neighbourhood": "Walnut Grove"
+        },
+        {
+          "address": "20640 Dewdney Trunk Road",
+          "city": "Maple Ridge",
+          "name": "The Keg Steakhouse + Bar — Maple Ridge",
+          "neighbourhood": "Maple Ridge Town Centre"
+        },
+        {
+          "address": "11151 No. 5 Road",
+          "city": "Richmond",
+          "name": "The Keg Steakhouse + Bar — Richmond South",
+          "neighbourhood": "Ironwood"
+        },
+        {
+          "address": "15146 100th Avenue",
+          "city": "Surrey",
+          "name": "The Keg Steakhouse + Bar — Guildford",
+          "neighbourhood": "Guildford"
+        },
+        {
+          "address": "15180 32nd Avenue",
+          "city": "Surrey",
+          "name": "The Keg Steakhouse + Bar — Morgan Creek",
+          "neighbourhood": "Morgan Creek"
+        },
+        {
+          "address": "7948 120th Street",
+          "city": "Surrey",
+          "name": "The Keg Steakhouse + Bar — Scott Road",
+          "neighbourhood": "Newton"
+        },
+        {
+          "address": "1121 Alberni Street",
+          "city": "Vancouver",
+          "name": "The Keg Steakhouse + Bar — Alberni",
+          "neighbourhood": "Downtown"
+        },
+        {
+          "address": "688 Dunsmuir Street",
+          "city": "Vancouver",
+          "name": "The Keg Steakhouse + Bar — Dunsmuir",
+          "neighbourhood": "Downtown"
+        },
+        {
+          "address": "1499 Anderson Street",
+          "city": "Vancouver",
+          "name": "The Keg Steakhouse + Bar — Granville Island",
+          "neighbourhood": "Granville Island"
+        },
+        {
+          "address": "1011 Mainland St",
+          "city": "Vancouver",
+          "name": "The Keg Steakhouse + Bar — Yaletown",
+          "neighbourhood": "Yaletown"
+        },
+        {
+          "address": "731 Main Street",
+          "city": "West Vancouver",
+          "name": "The Keg Steakhouse + Bar — Park Royal",
+          "neighbourhood": "Park Royal"
+        }
+      ]
     },
     {
       "address": "103 2nd St W, North Vancouver, BC V7M 2E7",
@@ -1187,7 +1368,99 @@
         "note": "Teriyaki chicken or crispy tofu over coconut rice with wok-fired vegetables and spicy yogurt; the bowl sits in the menu's Browns Favourites group and is the dish this North Shore-born chain is best known for.",
         "price": 25
       },
-      "sourceNote": "BC prices from Browns' own website menu (as transcribed for its Vernon, BC location), cross-checked with BC SkipTheDishes listings, which agree; chain menus are standardised, though Alberta and Ontario delivery listings price the Dragon Bowl higher, at $27.25–27.50; Lower Lonsdale address and open status from the location's OpenTable listing, checked Dec 20, 2026"
+      "sourceNote": "BC prices from Browns' own website menu (as transcribed for its Vernon, BC location), cross-checked with BC SkipTheDishes listings, which agree; chain menus are standardised, though Alberta and Ontario delivery listings price the Dragon Bowl higher, at $27.25–27.50; Lower Lonsdale address and open status from the location's OpenTable listing, checked Dec 20, 2026",
+      "locations": [
+        {
+          "address": "1329 Lougheed Highway",
+          "city": "Coquitlam",
+          "name": "Browns Socialhouse — Schoolhouse",
+          "neighbourhood": "Maillardville"
+        },
+        {
+          "address": "Unit 120 – 2950 Glen Drive",
+          "city": "Coquitlam",
+          "name": "Browns Socialhouse — Town Centre",
+          "neighbourhood": "Coquitlam Town Centre"
+        },
+        {
+          "address": "Unit B101 – 20065 Langley Bypass",
+          "city": "Langley",
+          "name": "Browns Socialhouse — Langley Centre",
+          "neighbourhood": "Langley City Centre"
+        },
+        {
+          "address": "A101 – 20159 88th Avenue",
+          "city": "Langley",
+          "name": "Browns Socialhouse — Walnut Grove",
+          "neighbourhood": "Walnut Grove"
+        },
+        {
+          "address": "20490 Lougheed Highway",
+          "city": "Maple Ridge",
+          "name": "Browns Socialhouse — Maple Ridge",
+          "neighbourhood": "Maple Ridge Town Centre"
+        },
+        {
+          "address": "103 2nd St W",
+          "city": "North Vancouver",
+          "name": "Browns Socialhouse — Lower Lonsdale",
+          "neighbourhood": "Lower Lonsdale"
+        },
+        {
+          "address": "1255 Lynn Valley Road",
+          "city": "North Vancouver",
+          "name": "Browns Socialhouse — Lynn Valley",
+          "neighbourhood": "Lynn Valley"
+        },
+        {
+          "address": "215 Newport Drive",
+          "city": "Port Moody",
+          "name": "Browns Socialhouse — Newport Village",
+          "neighbourhood": "Newport Village"
+        },
+        {
+          "address": "1020 – 11660 Steveston Highway",
+          "city": "Richmond",
+          "name": "Browns Socialhouse — Ironwood",
+          "neighbourhood": "Ironwood"
+        },
+        {
+          "address": "105 – 16030 24th Avenue",
+          "city": "Surrey",
+          "name": "Browns Socialhouse — Grandview Corners",
+          "neighbourhood": "Grandview Heights (South Surrey)"
+        },
+        {
+          "address": "Unit 100 – 15260 56th Avenue",
+          "city": "Surrey",
+          "name": "Browns Socialhouse — Panorama",
+          "neighbourhood": "Panorama Ridge"
+        },
+        {
+          "address": "1601 152nd Street",
+          "city": "Surrey",
+          "name": "Browns Socialhouse — Semiahmoo",
+          "neighbourhood": "Semiahmoo (South Surrey)"
+        },
+        {
+          "address": "#A1 9666 King George Boulevard",
+          "city": "Surrey",
+          "name": "Browns Socialhouse — Surrey Centre",
+          "neighbourhood": "Surrey City Centre"
+        },
+        {
+          "address": "3651 W 10th Avenue",
+          "city": "Vancouver",
+          "name": "Browns Socialhouse — Point Grey",
+          "neighbourhood": "Point Grey"
+        },
+        {
+          "address": "675 Cambie Street",
+          "city": "Vancouver",
+          "name": "Browns Socialhouse — Queen Elizabeth Theatre",
+          "neighbourhood": "Downtown"
+        }
+      ]
     },
     {
       "address": "4525 Lougheed Hwy, Burnaby, BC V5C 3Z6",
@@ -1220,7 +1493,81 @@
         "note": "Cajun-spiced blackened chicken, the dish chain menu roundups call the one that built Earls; it is also the top-ordered main on this Brentwood location's own menu.",
         "price": 33.75
       },
-      "sourceNote": "Prices from the merchant-set DoorDash menu for the Brentwood location, fetched Dec 20, 2026; the Cajun Blackened Chicken price ($33.75) matches earls.ca's BC dine-in menu, so delivery and dine-in pricing agree for this location; address and open status from the location's active menu listing, checked Dec 20, 2026"
+      "sourceNote": "Prices from the merchant-set DoorDash menu for the Brentwood location, fetched Dec 20, 2026; the Cajun Blackened Chicken price ($33.75) matches earls.ca's BC dine-in menu, so delivery and dine-in pricing agree for this location; address and open status from the location's active menu listing, checked Dec 20, 2026",
+      "locations": [
+        {
+          "address": "4525 Lougheed Hwy",
+          "city": "Burnaby",
+          "name": "Earls Brentwood",
+          "neighbourhood": "Brentwood"
+        },
+        {
+          "address": "6070 Silver Drive",
+          "city": "Burnaby",
+          "name": "Earls Station Square",
+          "neighbourhood": "Metrotown"
+        },
+        {
+          "address": "6339 200th Street, Unit 600",
+          "city": "Langley",
+          "name": "Earls Langley",
+          "neighbourhood": "Willowbrook"
+        },
+        {
+          "address": "2850 Shaughnessy, Unit 5100",
+          "city": "Port Coquitlam",
+          "name": "Earls Port Coquitlam",
+          "neighbourhood": "Port Coquitlam City Centre"
+        },
+        {
+          "address": "5300 No. 3 Road, Unit 304",
+          "city": "Richmond",
+          "name": "Earls Richmond",
+          "neighbourhood": "Brighouse"
+        },
+        {
+          "address": "10160 152nd Street",
+          "city": "Surrey",
+          "name": "Earls Guildford",
+          "neighbourhood": "Guildford"
+        },
+        {
+          "address": "16071 24th Avenue",
+          "city": "Surrey",
+          "name": "Earls South Surrey",
+          "neighbourhood": "Grandview Heights (South Surrey)"
+        },
+        {
+          "address": "1601 West Broadway",
+          "city": "Vancouver",
+          "name": "Earls Fir Street",
+          "neighbourhood": "Fairview (South Granville)"
+        },
+        {
+          "address": "1185 Robson Street",
+          "city": "Vancouver",
+          "name": "Earls Robson",
+          "neighbourhood": "West End"
+        },
+        {
+          "address": "905 Hornby Street",
+          "city": "Vancouver",
+          "name": "Earls Test Kitchen",
+          "neighbourhood": "Downtown"
+        },
+        {
+          "address": "1095 Mainland Street",
+          "city": "Vancouver",
+          "name": "Earls Yaletown",
+          "neighbourhood": "Yaletown"
+        },
+        {
+          "address": "1375 Bellevue Avenue",
+          "city": "West Vancouver",
+          "name": "Earls Ambleside Beach",
+          "neighbourhood": "Ambleside"
+        }
+      ]
     },
     {
       "address": "1476 Kingsway, Vancouver, BC V5N 2R5",
@@ -1254,7 +1601,147 @@
         "note": "Fresh Canadian beef with White Spot's signature Triple 'O' sauce and a pickle, served with fries and coleslaw; the burger that made this BC-born chain famous and still the order guides and regulars name first.",
         "price": 18.25
       },
-      "sourceNote": "Prices from White Spot's official online menu at whitespot.ca (per-location dine-in menus are standardised; verified on the official North Vancouver menu page and cross-checked against other BC locations' official pages); delivery prices at the Kingsway location run higher; Kingsway location confirmed open via its active merchant delivery menu, checked Dec 20, 2026"
+      "sourceNote": "Prices from White Spot's official online menu at whitespot.ca (per-location dine-in menus are standardised; verified on the official North Vancouver menu page and cross-checked against other BC locations' official pages); delivery prices at the Kingsway location run higher; Kingsway location confirmed open via its active merchant delivery menu, checked Dec 20, 2026",
+      "locations": [
+        {
+          "address": "4129 Lougheed Highway",
+          "city": "Burnaby",
+          "name": "White Spot Gilmore",
+          "neighbourhood": "Brentwood"
+        },
+        {
+          "address": "6500 Hastings Street",
+          "city": "Burnaby",
+          "name": "White Spot Kensington",
+          "neighbourhood": "Kensington"
+        },
+        {
+          "address": "7519 Market Crossing",
+          "city": "Burnaby",
+          "name": "White Spot Marine & Byrne",
+          "neighbourhood": "Big Bend (Market Crossing)"
+        },
+        {
+          "address": "5550 Kingsway",
+          "city": "Burnaby",
+          "name": "White Spot Metrotown",
+          "neighbourhood": "Metrotown"
+        },
+        {
+          "address": "3025 Lougheed Highway",
+          "city": "Coquitlam",
+          "name": "White Spot Sunwood Square",
+          "neighbourhood": "Sunwood Square"
+        },
+        {
+          "address": "20077 91A Avenue",
+          "city": "Langley",
+          "name": "White Spot Walnut Grove",
+          "neighbourhood": "Walnut Grove"
+        },
+        {
+          "address": "20855 Lougheed Highway",
+          "city": "Maple Ridge",
+          "name": "White Spot Maple Ridge",
+          "neighbourhood": "West Maple Ridge"
+        },
+        {
+          "address": "2205 Lonsdale Avenue",
+          "city": "North Vancouver",
+          "name": "White Spot Lonsdale",
+          "neighbourhood": "Lonsdale"
+        },
+        {
+          "address": "1100 – 333 Brooksbank Avenue",
+          "city": "North Vancouver",
+          "name": "White Spot Park & Tilford",
+          "neighbourhood": "Park & Tilford"
+        },
+        {
+          "address": "107 – 1226 Marine Drive",
+          "city": "North Vancouver",
+          "name": "White Spot Pemberton Plaza",
+          "neighbourhood": "Pemberton Heights"
+        },
+        {
+          "address": "2310 Ottawa Street",
+          "city": "Port Coquitlam",
+          "name": "White Spot Port Coquitlam",
+          "neighbourhood": "Fremont Village"
+        },
+        {
+          "address": "5880 No. 3 Road",
+          "city": "Richmond",
+          "name": "White Spot Ackroyd",
+          "neighbourhood": "Brighouse"
+        },
+        {
+          "address": "12800 Bridgeport Road",
+          "city": "Richmond",
+          "name": "White Spot Sweden Way",
+          "neighbourhood": "Bridgeport"
+        },
+        {
+          "address": "3880 Grant McConachie Way",
+          "city": "Richmond",
+          "name": "White Spot YVR",
+          "neighbourhood": "Sea Island (Vancouver International Airport)"
+        },
+        {
+          "address": "10181 152nd Street",
+          "city": "Surrey",
+          "name": "White Spot Guildford",
+          "neighbourhood": "Guildford"
+        },
+        {
+          "address": "15157 Highway 10",
+          "city": "Surrey",
+          "name": "White Spot Panorama",
+          "neighbourhood": "Panorama Ridge"
+        },
+        {
+          "address": "15877 Croydon Drive",
+          "city": "Surrey",
+          "name": "White Spot South Surrey Morgan Crossing",
+          "neighbourhood": "Morgan Crossing (South Surrey)"
+        },
+        {
+          "address": "1041 SW Marine Drive",
+          "city": "Vancouver",
+          "name": "White Spot Coast Hotel",
+          "neighbourhood": "Marpole"
+        },
+        {
+          "address": "718 Drake Street",
+          "city": "Vancouver",
+          "name": "White Spot Downtown Granville & Drake",
+          "neighbourhood": "Downtown"
+        },
+        {
+          "address": "405 Dunsmuir Street",
+          "city": "Vancouver",
+          "name": "White Spot Dunsmuir & Homer",
+          "neighbourhood": "Downtown"
+        },
+        {
+          "address": "5367 West Boulevard",
+          "city": "Vancouver",
+          "name": "White Spot Kerrisdale",
+          "neighbourhood": "Kerrisdale"
+        },
+        {
+          "address": "1476 Kingsway",
+          "city": "Vancouver",
+          "name": "White Spot Kingsway",
+          "neighbourhood": "Kensington-Cedar Cottage"
+        },
+        {
+          "address": "2518 W Broadway",
+          "city": "Vancouver",
+          "name": "White Spot Kitsilano",
+          "neighbourhood": "Kitsilano"
+        }
+      ]
     },
     {
       "address": "2702 Main St, Vancouver, BC V5T 3E8",
@@ -1272,7 +1759,8 @@
         "note": "Chef Andrea Carlson's hyper-seasonal tasting menu, renamed and rebuilt around a local botanical theme at every full moon; the format that has held the room's star since the Vancouver guide launched",
         "price": 175
       },
-      "sourceNote": "MICHELIN Guide Vancouver 2026 (one star) and the restaurant's own site/OpenTable listing for the $175 Moon Menu price, checked Dec 2026; the bar also takes walk-ins for individual courses and snacks"
+      "sourceNote": "MICHELIN Guide Vancouver 2026 (one star) and the restaurant's own site/OpenTable listing for the $175 Moon Menu price, checked Dec 2026; the bar also takes walk-ins for individual courses and snacks",
+      "michelinStars": 1
     },
     {
       "address": "2808 Cambie St, Vancouver, BC V5Z 2V5",
@@ -1302,7 +1790,8 @@
         "note": "Hanging-oven roast duck from the Quanjude house founded in Beijing in 1864, carved tableside with crepes, scallion and sweet bean paste; the crispy skin is served first, dipped in sugar. Canada's only Michelin-starred Chinese restaurant",
         "price": 128
       },
-      "sourceNote": "MICHELIN Guide Vancouver 2026 (one star); duck and dish prices from recent diner-reported menu prices (TripAdvisor review and menu roundups, 2026); tasting menu prices from the restaurant's own website via Oct 2026 menu compilations"
+      "sourceNote": "MICHELIN Guide Vancouver 2026 (one star); duck and dish prices from recent diner-reported menu prices (TripAdvisor review and menu roundups, 2026); tasting menu prices from the restaurant's own website via Oct 2026 menu compilations",
+      "michelinStars": 1
     },
     {
       "address": "4376 Fraser St, Vancouver, BC V5V 4G3",
@@ -1325,7 +1814,8 @@
         "note": "Chef Masayoshi Baba's roughly 20-course Edomae omakase built on British Columbia fish, moving from seasonal appetisers to nigiri; no à la carte menu. Named North America's Best Japanese Restaurant at the 2026 World Culinary Awards",
         "price": 260
       },
-      "sourceNote": "MICHELIN Guide Vancouver 2026 (one star); omakase prices from the restaurant's own website and its OpenTable experiences listing, checked Oct–Nov 2026"
+      "sourceNote": "MICHELIN Guide Vancouver 2026 (one star); omakase prices from the restaurant's own website and its OpenTable experiences listing, checked Oct–Nov 2026",
+      "michelinStars": 1
     },
     {
       "address": "1038 Mainland St, Vancouver, BC V6B 2T4",
@@ -1351,7 +1841,8 @@
         "note": "A theatrical omakase built around seasonal ingredients flown in from Japan, choreographed like a performance and closing with a tea ceremony; dinner runs two seatings a night",
         "price": 335
       },
-      "sourceNote": "MICHELIN Guide Vancouver 2026 (one star); dinner and lunch prices from the restaurant's own website and OpenTable listing, checked Oct 2026 (dinner rises to $340 in Jan 2027)"
+      "sourceNote": "MICHELIN Guide Vancouver 2026 (one star); dinner and lunch prices from the restaurant's own website and OpenTable listing, checked Oct 2026 (dinner rises to $340 in Jan 2027)",
+      "michelinStars": 1
     },
     {
       "address": "269 Powell St, Vancouver, BC V6A 1G3",
@@ -1381,7 +1872,8 @@
         "note": "Chef Jean-Christophe Poirier's weekly-changing four-course menu of the Québécois cooking he grew up with — think pâté en croûte, duck ballotine and tarte Tatin — and the best-value starred dinner in Vancouver",
         "price": 118
       },
-      "sourceNote": "MICHELIN Guide Vancouver 2026 (one star); table d'hôte and snack prices from the restaurant's autumn 2026 menu as reported by local guides, checked Dec 2026"
+      "sourceNote": "MICHELIN Guide Vancouver 2026 (one star); table d'hôte and snack prices from the restaurant's autumn 2026 menu as reported by local guides, checked Dec 2026",
+      "michelinStars": 1
     },
     {
       "address": "363 E Broadway, Vancouver, BC V5T 1W5",
@@ -1399,7 +1891,8 @@
         "note": "A 16-course omakase built on yakitori grilled over Kishu binchotan charcoal at chef Pete Ho's 14-seat counter, weaving in chawanmushi, chicken paitan broth and a soboro don finish; named Canada's Best New Restaurant by Canada's 100 Best",
         "price": 195
       },
-      "sourceNote": "MICHELIN Guide Vancouver 2026 (one star); omakase price from the restaurant's own website/OpenTable listing, checked Oct–Dec 2026 (up from $175 earlier in 2026)"
+      "sourceNote": "MICHELIN Guide Vancouver 2026 (one star); omakase price from the restaurant's own website/OpenTable listing, checked Oct–Dec 2026 (up from $175 earlier in 2026)",
+      "michelinStars": 1
     },
     {
       "address": "795 Jervis St, Vancouver, BC V6E 2B1",
@@ -1417,7 +1910,8 @@
         "note": "Chef Juhyun Lee's 15-course Edomae omakase at a six-seat counter, with a nod to his Korean roots in a fried karei flounder rice dish; Lee won the MICHELIN Young Chef Award in 2025 and Gold for Best Omakase at the 2026 Vancouver Magazine awards",
         "price": 300
       },
-      "sourceNote": "MICHELIN Guide Vancouver 2026 (one star); omakase price from the restaurant's own website/Tock listing, checked Oct 2026"
+      "sourceNote": "MICHELIN Guide Vancouver 2026 (one star); omakase price from the restaurant's own website/Tock listing, checked Oct 2026",
+      "michelinStars": 1
     },
     {
       "address": "1066 W Hastings St, Vancouver, BC V6E 3X2",
@@ -1435,7 +1929,8 @@
         "note": "One fixed course at chef Yoji Masuda's six-seat counter hidden inside Oceanic Plaza: four to five appetisers, ten to twelve pieces of nigiri on sugar-free aged red-vinegar rice, and a closing soup. Masuda won the MICHELIN Young Chef Award in 2024",
         "price": 320
       },
-      "sourceNote": "MICHELIN Guide Vancouver 2026 (one star); course price from the restaurant's official menu page (sushimasuda.com), verified Oct 2026 (up from $230–$260 in earlier years)"
+      "sourceNote": "MICHELIN Guide Vancouver 2026 (one star); course price from the restaurant's official menu page (sushimasuda.com), verified Oct 2026 (up from $230–$260 in earlier years)",
+      "michelinStars": 1
     }
   ],
   "region": "Lower Mainland, BC"

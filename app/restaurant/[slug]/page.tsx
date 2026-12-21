@@ -20,8 +20,15 @@ export async function generateMetadata({
   const { slug } = await params;
   const r = getRestaurant(slug);
   if (!r) return { title: "Restaurant not found — Eatsicle" };
-  const title = `${r.name} ${r.city} — the dish to order: ${r.signatureDish.name}`;
-  const description = `${r.name} in ${r.neighbourhood}, ${r.city} (${r.cuisine}): the dish to order is ${r.signatureDish.name}${r.signatureDish.price !== null ? ` (${formatPrice(r.signatureDish.price)})` : ""}. ${r.signatureDish.note}`;
+  const starsText = r.michelinStars
+    ? r.michelinStars === 2
+      ? "two Michelin stars"
+      : "one Michelin star"
+    : null;
+  const title = starsText
+    ? `${r.name} ${r.city}, ${starsText} — the dish to order: ${r.signatureDish.name}`
+    : `${r.name} ${r.city} — the dish to order: ${r.signatureDish.name}`;
+  const description = `${r.name} in ${r.neighbourhood}, ${r.city} (${r.cuisine})${starsText ? `, holder of ${starsText} in the MICHELIN Guide` : ""}: the dish to order is ${r.signatureDish.name}${r.signatureDish.price !== null ? ` (${formatPrice(r.signatureDish.price)})` : ""}. ${r.signatureDish.note}`;
   return {
     title,
     description,
@@ -62,6 +69,14 @@ export default async function RestaurantPage({
       {r.address && <p className="mt-1 text-muted">{r.address}</p>}
       {r.areaNote && <p className="mt-1 text-muted">{r.areaNote}</p>}
       <p className="mt-1 font-semibold">{r.priceBand}</p>
+      {r.michelinStars && (
+        <p className="mt-3">
+          <span className="rounded-full bg-accent-soft px-3 py-1 text-sm font-semibold text-accent-dark">
+            {"★".repeat(r.michelinStars)} Michelin Guide{" "}
+            {r.michelinStars === 2 ? "two stars" : "one star"} (2026)
+          </span>
+        </p>
+      )}
 
       <section className="mt-8 rounded-2xl border border-line bg-card p-6 shadow-sm">
         <p className="text-xs font-bold uppercase tracking-wide text-accent-dark">
@@ -125,6 +140,36 @@ export default async function RestaurantPage({
             From published sources only — always confirm allergies and dietary
             needs with the restaurant before ordering.
           </p>
+        </section>
+      )}
+
+      {r.locations && r.locations.length > 1 && (
+        <section className="mt-8">
+          <h2 className="font-display text-2xl">
+            Locations across the Lower Mainland
+          </h2>
+          <p className="mt-2 text-sm text-muted">
+            The menu and the signature dish are the same across the chain, so
+            the pick above holds at every location. Prices can vary slightly
+            by location.
+          </p>
+          <ul className="mt-3 divide-y divide-line rounded-2xl border border-line bg-card">
+            {[...r.locations]
+              .sort((a, b) =>
+                a.city === b.city
+                  ? a.name.localeCompare(b.name)
+                  : a.city.localeCompare(b.city),
+              )
+              .map((l) => (
+                <li key={l.name} className="px-5 py-3">
+                  <span className="font-semibold">{l.name}</span>
+                  <span className="text-muted">
+                    {" "}
+                    — {l.address}, {l.city} ({l.neighbourhood})
+                  </span>
+                </li>
+              ))}
+          </ul>
         </section>
       )}
 
